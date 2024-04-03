@@ -11,4 +11,4 @@ Voici un listing des différents travaux pratiques effectué :
 
 Voici un lien vers le fichier db et le fichier web qui sont la base de c'est tp.
 * [DNS](https://github.com/MaximeMalpica/l2-6/wiki/DNS)
-* [WEB]() 
+* [WEB](https://github.com/MaximeMalpica/l2-6/wiki/WEB) 
