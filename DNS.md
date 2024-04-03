@@ -31,7 +31,7 @@ zone "l2-6.ephec-ti.be." {
 
   allow-transfer {
 
-    none;
+  none;
 
   };
 
