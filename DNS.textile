@@ -2,6 +2,8 @@
 
 ***
 
+## named.conf
+
 options {
   directory "/var/cache/bind";
   // version statement for security to avoid hacking known weaknesses
