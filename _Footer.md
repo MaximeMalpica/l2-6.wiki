@@ -8,3 +8,7 @@ Voici un listing des différents travaux pratiques effectué :
 * TP4 : DNS public
 * TP5 : Configuration du service web public
 * TP6 : Sécurisation du service web public
+
+Voici un lien vers le fichier db et le fichier web qui sont la base de c'est tp.
+* [DNS]()
+* [WEB]() 
