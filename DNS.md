@@ -25,6 +25,8 @@
        dnssec-policy default;
      };
 
+Ici on fait en sorte que la zone piur l2-6.ephec-ti.be. utilise le bon fichier et on ajoute les deux lignes pour DNSSEC comme indiqué dans les consignes.
+
 ## l2-6.zone
 
      $ORIGIN l2-6.ephec-ti.be.
