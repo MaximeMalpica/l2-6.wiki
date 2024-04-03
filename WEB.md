@@ -6,16 +6,7 @@
 
 ## docker-compose.yml
 
-## products.php
-
-## my-resolve.conf
-```
-[mariadb]
-disable-skip-name-resolve=1
-```
-Ce fichier permet d'autoriser la résolution de noms dans la configuration.
-
-## dockerfile
+## dockerfile (nginx)
 ```
 FROM nginx:latest
 COPY ./nginx.conf /etc/nginx/nginx.conf
@@ -24,6 +15,22 @@ RUN apt update
 ```
 Ce fichier permet de créer une image nginx depuis une vrai image nginx:latest. 
 Elle copie le fichier nginx.conf et le dossier html vers un repertoire dans l'image.
+
+## dockerfile (php)
+```
+FROM php:8.3-fpm
+RUN docker-php-ext-install mysqli
+````
+Ce fichier permet de créer une image php depuis l'image php:8.3-fpm
+
+## products.php
+
+## my-resolve.conf
+```
+[mariadb]
+disable-skip-name-resolve=1
+```
+Ce fichier permet d'autoriser la résolution de noms dans la configuration.
 
 ## woodytoys.sql
 ```
@@ -44,3 +51,5 @@ INSERT INTO products(name, price) VALUES
 ```
 
 Ce fichier permet de créer les tables dans la base de données.
+
+
