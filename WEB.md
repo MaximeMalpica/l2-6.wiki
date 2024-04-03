@@ -2,7 +2,7 @@
 
 ***
 
-# nginx.conf
+## nginx.conf
     events {
         # Définissez vos événements ici
     }
@@ -45,7 +45,7 @@
     
     }
 
-# docker-compose.yml
+## docker-compose.yml
 
    services:
      web:
@@ -86,7 +86,7 @@
     networks:
       api: 
 
-# products.php
+## products.php
 
      <html>
      <style>
