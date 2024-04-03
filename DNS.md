@@ -57,3 +57,4 @@
      RUN chown -R bind:bind /etc/bind
      CMD ["/usr/sbin/named", "-g", "-c", "/etc/bind/named.conf", "-u", "bind"]
 
+Dans ce dockerfile, on se base sur l'image "bind". On y copie les deux fichiers de configuration plus haut, on met l'utilisateur bind comme propriétaire du dossier /etc/bind pour qu'il puisse l'utiliser et finalement on lance le serveur bind.
