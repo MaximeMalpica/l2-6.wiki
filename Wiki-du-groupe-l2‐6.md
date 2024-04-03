@@ -1,2 +1,11 @@
+# WIKI DES TP'S COURS D'ADMINI 2
+
 Bienvenue sur le dépôt GitHub de notre projet, basé sur les travaux pratiques 3, 4, 5 et 6 du cours d'administration système 2. 
-Notre projet vise à mettre en pratique les concepts et les compétences acquises au cours de ces TP. Explorez nos fichiers pour découvrir notre implémentation et n'hésitez pas à contribuer ou à poser des questions. Merci de votre intérêt et de votre soutien !
+Notre projet vise à mettre en pratique les concepts et les compétences acquises au cours de ces TP. 
+
+Voici un listing des différents tp effectué :
+* TP3 : Sécurisation des VPS
+* TP4 : DNS public
+* TP5 : Configuration du service web public
+* TP6 : Sécurisation du service web public
+
