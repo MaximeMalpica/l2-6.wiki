@@ -4,7 +4,7 @@
 
 ## named.conf
 
-options {
+**options {
 
   directory "/var/cache/bind";
 
@@ -39,7 +39,7 @@ zone "l2-6.ephec-ti.be." {
 
   dnssec-policy default;
 
-};
+};**
 
 ## l2-6.zone
 
