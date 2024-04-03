@@ -17,7 +17,7 @@
      
      zone "l2-6.ephec-ti.be." {
        type master;
-       file "/etc/bind/l2-6";
+       file "/etc/bind/l2-6.zone";
        allow-transfer {
          none;
        };
@@ -27,8 +27,9 @@
 
 ## l2-6.zone
 
+     $ORIGIN l2-6.ephec-ti.be.
      $TTL 86400
-     @       IN      SOA     l2-6.ephec-ti.be. admin.l2-4.ephec-ti.be. (
+     @       IN      SOA     l2-6.ephec-ti.be. admin.l2-6.ephec-ti.be. (
                              2024030901      ; Serial
                              3600            ; Refresh
                              1800            ; Retry
@@ -37,14 +38,14 @@
                              )
      
      ; Name servers
-     @       IN      NS      ns.l2-4.ephec-ti.be.
+     @       IN      NS      ns.l2-6.ephec-ti.be.
      
      ; A Records
      @       IN      A       54.37.13.241
      www     IN      A       54.37.13.241
-     blog 	IN	A	54.37.13.241
-     ns      IN      A       54.37.13.241	
-     github	IN 	CNAME	
+     blog     IN    A    54.37.13.241
+     ns      IN      A       54.37.13.241
+     github    IN     CNAME    github.com.l2-6.ephec-ti.be
      ;
 
 
