@@ -93,3 +93,8 @@
      </table>
      </body>
      </html>
+
+## my-resolve.cnf
+[mariadb]
+disable-skip-name-resolve=1
+
