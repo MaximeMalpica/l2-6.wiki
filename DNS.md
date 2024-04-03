@@ -4,6 +4,27 @@
 
 ## named.conf
 
+options {
+  directory "/var/cache/bind";
+  // version statement for security to avoid hacking known weaknesses
+  // if the real version number is revealed
+  version "not currently available";
+  allow-query { any; };
+  allow-query-cache { none; };
+  recursion no;
+};
+
+
+zone "l2-6.ephec-ti.be." {
+  type master;
+  file "/etc/bind/l2-6";
+  allow-transfer {
+    none;
+  };
+  inline-signing yes;
+  dnssec-policy default;
+};
+
 
 ## l2-6.zone
 
