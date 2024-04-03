@@ -48,6 +48,7 @@
      github    IN     CNAME    github.com.l2-6.ephec-ti.be
      ;
 
+On indique le SOA l2-6.ephec-ti.be, le name server ns.l2-6.ephec-ti.be, et on donne l'IP du VPS pour tous les services sauf github qui renvoie à la page github du groupe.
 
 ## dockerfile
 
