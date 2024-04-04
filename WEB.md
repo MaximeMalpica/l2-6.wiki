@@ -61,7 +61,7 @@
            - ./html:/var/www/html
            - ../certificate:/etc/letsencrypt/archive/www.l2-6.ephec-ti.be/
          networks:
-           - api
+           - dmz
      
        php:
          image: image-php
@@ -75,7 +75,8 @@
          volumes:
            - ./html:/var/www/html
          networks:
-           - api
+           - dmz
+           - db_net
      
        mariadb:
          image: mariadb
@@ -90,10 +91,11 @@
            - ./db/sql:/docker-entrypoint-initdb.d
            - ./db/cnf/my-resolve.cnf:/etc/mysql/conf.d/my-resolve.cnf
          networks:
-           - api
+           - db_net
      
      networks:
-       api: 
+       dmz:
+       db_net: 
 
 ## dockerfile (nginx)
 ```
