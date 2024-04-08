@@ -47,6 +47,10 @@
     
     }
 
+On définit le format de log, et on le redirige vers le /dev/stdout du container pour l'envoyer sur l'hôte. Ensuite on indique les fichiers de certificat pour le https.
+
+On définit 4 sections 'server': la première redirige les connections http au port 80 vers le https au pot 443, la deuxième est le www au port 443, et la troisième et la quatrième font la même chose avec le blog. Pour le www on ajoute aussi une directive pour transmettre au container php quand le chemin fini en '.php'.
+
 ## docker-compose.yml
 
      services:
@@ -97,9 +101,6 @@
        dmz:
        db_net: 
 
-On définit le format de log, et on le redirige vers le /dev/stdout du container pour l'envoyer sur l'hôte. Ensuite on indique les fichiers de certificat pour le https.
-
-On définit 4 sections 'server': la première redirige les connections http au port 80 vers le https au pot 443, la deuxième est le www au port 443, et la troisième et la quatrième font la même chose avec le blog. Pour le www on ajoute aussi une directive pour transmettre au container php quand le chemin fini en '.php'.
 
 ## dockerfile (nginx)
 ```
