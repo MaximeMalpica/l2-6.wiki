@@ -101,7 +101,7 @@ On définit 4 sections 'server': la première redirige les connections http au p
        dmz:
        db_net: 
 
-On a 3 container dans deux réseaux comme demandé.
+On a 3 container dans deux réseaux comme demandé. Le web mappe les ports 80 et 443 pour recevoir des requêtes http et https et a accès au dossier des pages web et aux certificats (dans des volumes docker). Pour le container php on définit des variables qui seront utilisées dans le script php, et on lui donne aussi accès au volume des pages web. Le container mariadb définit d'autres variables pour que les autres composants puisse trouver les informations sur le mot de passe etc ; et a accès à deux volumes docker pour sa configuration.
 
 ## dockerfile (nginx)
 ```
@@ -111,7 +111,7 @@ COPY ./html /var/www/html
 RUN apt update
 ```
 Ce fichier permet de créer une image nginx depuis une vrai image nginx:latest. 
-Elle copie le fichier nginx.conf et le dossier html vers un repertoire dans l'image. Le web mappe les ports 80 et 443 pour recevoir des requêtes http et https et a accès au dossier des pages web et aux certificats (dans des volumes docker). Pour le container php on définit des variables qui seront utilisées dans le script php, et on lui donne aussi accès au volume des pages web. Le container mariadb définit d'autres variables pour que les autres composants puisse trouver les informations sur le mot de passe etc ; et a accès à deux volumes docker pour sa configuration.
+Elle copie le fichier nginx.conf et le dossier html vers un repertoire dans l'image.
 
 ## dockerfile (php)
 ```
