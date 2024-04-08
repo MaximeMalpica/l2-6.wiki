@@ -196,4 +196,5 @@ Ce fichier permet de créer les tables dans la base de données.
      </body>
      </html>
 
+Le script php pour la page products.php qui va se connecter à la base de données et remplir un tableau en fonction du contenu.
 
