@@ -31,6 +31,8 @@ Le server DNS est un conteneur BIND. Les ports 53 et 853 sont ouverts afin de pe
 
 **3. Le server MAIL**
 
+A COMPLETER.....
+
 ## Liste des vulnérabilités et menaces pesant sur ces biens
 
 
