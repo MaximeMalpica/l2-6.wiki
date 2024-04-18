@@ -13,13 +13,13 @@ Cours : Administration système et réseau
 
 
 ## Identification des biens à protéger
-1. Le vps
+**1. Le VPS**
 
-2. Le server Web
+**2. Le server Web**
 
-3. Le server DNS
+**3. Le server DNS**
 
-4. Le server MAIL
+**4. Le server MAIL**
 
 ## Liste des vulnérabilités et menaces pesant sur ces biens
 
