@@ -44,7 +44,7 @@ A COMPLETER.....
 
 1. DOS (Denial Of Service)
 
-...
+Le DOS (Denial Of Service) sur un serveur web consiste à submerger le serveur avec un flux massif de demandes, le rendant indisponible pour les utilisateurs légitimes. Ces attaques paralyse le serveur, ce qui entraîne donc une interruption du service. Voici les facteurs pouvant entraîner cette vulnérabilité : absence de pare-feu efficace, serveurs mal configurés, mauvaise gestion des requêtes.
 
 2. Mauvais contrôle d'accès
 
