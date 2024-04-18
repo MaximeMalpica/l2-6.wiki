@@ -8,10 +8,10 @@ Membre :
 Cours : Administration système et réseau
 
 ***
+## Schéma
 
-_## Schéma_
 
-
+***
 ## Identification des biens à protéger
 **1. Le server Web**
 
@@ -37,6 +37,7 @@ A COMPLETER.....
 
 A COMPLETER.....
 
+***
 ## Liste des vulnérabilités et menaces pesant sur ces biens
 
 **1. Le server Web**
@@ -66,6 +67,7 @@ A COMPLETER.....
 
 A COMPLETER...
 
+***
 ## Evaluation des risques
 
 
