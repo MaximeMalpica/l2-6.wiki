@@ -9,7 +9,7 @@ Cours : Administration système et réseau
 
 ***
 
-##Schéma
+## Schéma
 
 
 ## Identification des biens à protéger
