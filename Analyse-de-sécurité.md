@@ -106,9 +106,54 @@ A COMPLETER...
 
 ## Choix et mise en oeuvre des contre-mesures pour contrer les risques
 
+**1. Le server Web**
 
+A COMPLETER...
+
+**2. Le server DNS**
+
+A COMPLETER...
+
+**3. Le server MAIL**
+
+A COMPLETER...
+ 
+**4. L'hôte docker (VPS)**
+
+A COMPLETER...
 
 ## Prévisions des risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
 
+**1. Le server Web**
+
+A COMPLETER...
+
+**2. Le server DNS**
+
+A COMPLETER...
+
+**3. Le server MAIL**
+
+A COMPLETER...
+ 
+**4. L'hôte docker (VPS)**
+
+A COMPLETER...
 
 ## Evaluation et maintien des contre-mesures
+
+**1. Le server Web**
+
+A COMPLETER...
+
+**2. Le server DNS**
+
+A COMPLETER...
+
+**3. Le server MAIL**
+
+A COMPLETER...
+ 
+**4. L'hôte docker (VPS)**
+
+A COMPLETER...
