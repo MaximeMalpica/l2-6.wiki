@@ -84,6 +84,21 @@ A COMPLETER...
 ***
 ## Evaluation des risques
 
+**1. Le server Web**
+
+A COMPLETER...
+
+**2. Le server DNS**
+
+A COMPLETER...
+
+**3. Le server MAIL**
+
+A COMPLETER...
+ 
+**4. L'hôte docker (VPS)**
+
+A COMPLETER...
 
 ## Choix et mise en oeuvre des contre-mesures pour contrer les risques
 
