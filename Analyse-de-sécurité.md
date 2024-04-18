@@ -45,7 +45,18 @@ A COMPLETER.....
 
 **2. Le server DNS**
 
-A COMPLETER.....
+1. L'ID Spoofing
+
+Cette vulnérabilité attaque le server DNS en falsifiant les réponses DNS. L'attaquant peut prendre l'identité d'un utilisateur légitime en manipulant les données d'identification. Un exemple est la modification de certains fichiers de configuration qui peut entrainer des redirections malveillantes. Plusieurs moyens sont possible comme l'utilisation frauduleuse d'adresses IP, d'adresses MAC ou d'autres identifiants. 
+
+2. Cache Poisoning 
+
+ETC..
+
+3. Déni de service (DDOS)
+
+ETC..
+
 
 **3. Le server MAIL**
 
