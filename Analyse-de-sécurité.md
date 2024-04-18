@@ -48,16 +48,16 @@ A COMPLETER.....
 
 1. L'ID Spoofing
 
-Cette vulnérabilité attaque le server DNS en falsifiant les réponses DNS. L'attaquant peut prendre l'identité d'un utilisateur légitime en manipulant les données d'identification. Un exemple est la modification de certains fichiers de configuration qui peut entrainer des redirections malveillantes. Plusieurs moyens sont possible comme l'utilisation frauduleuse d'adresses IP, d'adresses MAC ou d'autres identifiants. 
+L'ID Spoofing est une vulnérabilité qui attaque le server DNS en falsifiant les réponses DNS. L'attaquant peut prendre l'identité d'un utilisateur légitime en manipulant les données d'identification. Un exemple est la modification de certains fichiers de configuration qui peut entrainer des redirections malveillantes. 
+Voici les facteurs pouvant entraîner cette vulnérabilité : défauts de configuration, faible complexité des identifiants, sécurité insuffisante.
 
 2. Cache Poisoning 
 
-ETC..
+Le cache poisoning DNS est une attaque malveillante qui corromps les données stockées dans la cache d'un serveur DNS. Cela peut conduire à la redirection d'un trafic légitime vers un site Web malveillant. Voici les facteurs pouvant entraîner cette vulnérabilité : manque de vérification des réponses DNS, défauts de configuration des serveurs DNS, défauts dans la gestion des autorisations.
 
 3. Déni de service (DDOS)
 
-ETC..
-
+Le déni de service (DDoS) est une attaque qui submerge un serveur par requêtes, le server est donc en incapacité de répondre aux demandes légitimes. Voici les facteurs pouvant entraîner cette vulnérabilité : amplification DNS, absence de filtrage des paquets, anque de protection contre les attaques par déni de service du côté fournisseur.
 
 **3. Le server MAIL**
 
