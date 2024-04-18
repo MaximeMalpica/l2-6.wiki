@@ -14,6 +14,7 @@ Cours : Administration système et réseau
 
 ## Identification des biens à protéger
 **1. Le server Web**
+
 Le server WEB contient plusieurs conteneurs Docker tous crée via un docker compose.
 
 1. Container NGINX, celui ci possède des ports ouverts pour les connexions HTTP et HTTPS (80 et 443 respectivement). Il est connecté a un network 'dmz' pour la communication avec le container PHP. Il possède un volume contenant les certificats TLS et un autre volume contenant les pages HTML des sites web.
@@ -25,7 +26,9 @@ Le server WEB contient plusieurs conteneurs Docker tous crée via un docker comp
 Tout ces containers permette le bon fonctionnement de deux sites web : www.l1-1.ephec-ti.be et blog.l1-1.ephec-ti.be
 
 **2. Le server DNS**
+
 Le server DNS est un conteneur BIND. Les ports 53 et 853 sont ouverts afin de permettre la gestion du DNS sur le réseau, le port 53 utilisé pour le DNS standard et le port 853 utilisé pour une version sécurisée.
+
 **3. Le server MAIL**
 
 ## Liste des vulnérabilités et menaces pesant sur ces biens
