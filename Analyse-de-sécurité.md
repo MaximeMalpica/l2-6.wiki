@@ -95,6 +95,11 @@ A COMPLETER...
 
 **2. Le server DNS**
 
+| # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
+|---|---------------------------|-------------|--------|----------------------|--------------------|
+| 1 | Déni de service (DDOS)    | Moyenne     | Élevé  | Élevé                | Utilisation de pare-feu pour filtrer le trafic malveillant. Configuration de règles de limitation de taux. Surveillance du trafic réseau. |
+| 2 | Cache Poisoning           | Faible      | Fort   | Moyen                | Mise en place de DNSSEC pour sécuriser les enregistrements DNS. |
+| 3 | L'ID Spoofing              | Faible      | Moyen  | Faible               | Utilisation de DNSSEC pour l'authentification des réponses DNS. |
 
 **3. Le server MAIL**
 
