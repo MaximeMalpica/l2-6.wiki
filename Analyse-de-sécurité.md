@@ -48,15 +48,15 @@ Le DOS (Denial Of Service) sur un serveur web consiste à submerger le serveur a
 
 2. Mauvais contrôle d'accès
 
-...
+Un mauvais contrôle d'accès sur un serveur web peut permettre à des utilisateurs non autorisés d'exploiter des ressources sensibles, d'accéder à des données confidentielles ou de perturber le fonctionnement normal du serveur. Voici les facteurs pouvant entraîner cette vulnérabilité : erreurs de configuration des paramètres de sécurité, Insuffisance des contrôles d'accès basés sur les rôles.
 
 3. Failles cryptographiques
 
-...
+Une faille cryptographique sur un serveur Web est une faiblesse de sécurité qui compromet la confidentialité et l'intégrité des données échangées entre le serveur et les clients. Voici les facteurs pouvant entraîner cette vulnérabilité : utilisation de protocoles obsolètes ou vulnérables, paramètres de chiffrement faibles ou mal configurés, absence total de chiffrement.
 
 4. Attaque par injection
 
-...
+Une attaque par injection sur un serveur web permet d'exploiter des failles de sécurité dans les applications web. Elle implique l'insertion de code malveillant, souvent en langage SQL. Cela peut permettre aux attaquants d'exécuter des commandes malveillantes directement sur la base de données lié a ce server web, compromettant ainsi la sécurité et l'intégrité des données stockées. Voici les facteurs pouvant entraîner cette vulnérabilité : absence de contrôle des données saisies par l'utilisateur.
 
 **2. Le server DNS**
 
