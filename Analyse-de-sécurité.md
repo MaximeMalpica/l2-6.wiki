@@ -42,7 +42,21 @@ A COMPLETER.....
 
 **1. Le server Web**
 
-A COMPLETER.....
+1. DOS (Denial Of Service)
+
+...
+
+2. Mauvais contrôle d'accès
+
+...
+
+3. Failles cryptographiques
+
+...
+
+4. Attaque par injection
+
+...
 
 **2. Le server DNS**
 
