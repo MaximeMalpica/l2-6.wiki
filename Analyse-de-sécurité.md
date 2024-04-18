@@ -9,7 +9,7 @@ Cours : Administration système et réseau
 
 ***
 
-# Identification des biens à protéger
+## Identification des biens à protéger
 
 
 # Liste des vulnérabilités et menaces pesant sur ces biens
