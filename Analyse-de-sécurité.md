@@ -88,10 +88,10 @@ A COMPLETER...
 
 | # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
 |---|---------------------------|-------------|--------|----------------------|--------------------|
-| 1 | DOS (Denial Of Service)  | Élevée      | Élevé  | Très Élevé           | Utilisation d'un pare-feu pour filtrer le trafic entrant. Mise en place de CDN. Utilisation de mécanismes de limitation de taux de requêtes. |
-| 2 | Attaque par injection     | Moyenne     | Très Élevé | Élevé           | Validation stricte des entrées utilisateur. Utilisation de requêtes paramétrées ou de procédures stockées. |
-| 3 | Mauvais contrôle d'accès | Moyenne     | Élevé  | Élevé                | Mise en place d'une authentification forte, gestion rigoureuse des autorisations. |
-| 4 | Failles cryptographiques | Faible      | Moyen  | Moyen                | Utilisation de bibliothèques de cryptographie réputées. Mise à jour régulière des algorithmes de chiffrement. |
+| 1 | DOS (Denial Of Service)  | Élevée      | Élevé  | Très Élevé           | Utilisation d'un pare-feu pour filtrer le trafic entrant. |
+| 2 | Attaque par injection     | Moyenne     | Très Élevé | Élevé           | Validation stricte des entrées utilisateur. |
+| 3 | Mauvais contrôle d'accès | Moyenne     | Élevé  | Élevé                | Gestion rigoureuse des autorisations. |
+| 4 | Failles cryptographiques | Faible      | Moyen  | Moyen                | Mise à jour régulière des algorithmes de chiffrement. |
 
 **2. Le server DNS**
 
