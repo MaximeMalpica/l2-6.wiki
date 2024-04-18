@@ -102,6 +102,11 @@ A COMPLETER...
 
 ## Choix et mise en oeuvre des contre-mesures pour contrer les risques
 
+| Colonne 1 | Colonne 2 | Colonne 3 |
+|-----------|-----------|-----------|
+| Ligne 1, Colonne 1 | Ligne 1, Colonne 2 | Ligne 1, Colonne 3 |
+| Ligne 2, Colonne 1 | Ligne 2, Colonne 2 | Ligne 2, Colonne 3 |
+
 
 ## Prévisions des risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
 
