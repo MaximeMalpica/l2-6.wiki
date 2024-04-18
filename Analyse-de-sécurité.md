@@ -86,7 +86,11 @@ A COMPLETER...
 
 **1. Le server Web**
 
-A COMPLETER...
+| Menace                        | Probabilité | Impact | Estimation du risque | Contre-mesure      |
+|-------------------------------|-------------|--------|----------------------|--------------------|
+| ID spoofing (5.2.1)          | Faible      | Fort   | Moyen                | DNSSEC             |
+| Cache Poisoning (5.2.1)      | Faible      | Fort   | Moyen                | DNSSEC             |
+| DOS (Deni Of Service) (5.2.2)| Moyenne     | Fort   | Elevé                | Serveur de backup |
 
 **2. Le server DNS**
 
@@ -102,10 +106,6 @@ A COMPLETER...
 
 ## Choix et mise en oeuvre des contre-mesures pour contrer les risques
 
-| Colonne 1 | Colonne 2 | Colonne 3 |
-|-----------|-----------|-----------|
-| Ligne 1, Colonne 1 | Ligne 1, Colonne 2 | Ligne 1, Colonne 3 |
-| Ligne 2, Colonne 1 | Ligne 2, Colonne 2 | Ligne 2, Colonne 3 |
 
 
 ## Prévisions des risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
