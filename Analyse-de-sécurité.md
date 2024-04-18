@@ -33,6 +33,9 @@ Le server DNS est un conteneur BIND. Les ports 53 et 853 sont ouverts afin de pe
 
 A COMPLETER.....
 
+**4. L'hôte docker (VPS)**
+
+
 ## Liste des vulnérabilités et menaces pesant sur ces biens
 
 
