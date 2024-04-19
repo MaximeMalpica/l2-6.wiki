@@ -294,16 +294,16 @@ Si Malware détecté, réinstallation du système, à voir avec le fournisseur e
 
 **1. Le server Web**
 
-A COMPLETER...
+Étant donné que notre site ne permet pas d'input des utilisateurs les contre-mesure ici semblent suffisantes. On veillera quand même à garder les logociels à jour.
 
 **2. Le server DNS**
 
-A COMPLETER...
+Le bon fonctionnement du DNS et du pare-feu doivent être régulièrement vérifier. DNSSEC offre une assez bonne protection.
 
 **3. Le server MAIL**
 
-A COMPLETER...
+C'est probablement le plus à surveiller car il y a plus d'interactions avec l'extérieur. On vérifie régulièrement l'état et les données du serveur.
  
 **4. L'hôte docker (VPS)**
 
-A COMPLETER...
+À surveiller de près car tous les services dépendent de lui. Mises à jour régulières.
