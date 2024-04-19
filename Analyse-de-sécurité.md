@@ -32,11 +32,17 @@ Le server DNS est un conteneur BIND. Les ports 53 et 853 sont ouverts afin de pe
 **3. Le server MAIL**
 
 Le serveur mail tourne dans un conteneur Docker aussi créé avec docker compose. Les ports 25 (SMTP), 143 (IMAP4), 465 (ESMTP), 587 (ESMTP) et 993 (IMAP4). Il utilise plusieurs volumes mappés comme ceci :
+
       - ./docker-data/dms/mail-data/:/var/mail/
+
       - ./docker-data/dms/mail-state/:/var/mail-state/
+
       - ./docker-data/dms/mail-logs/:/var/log/mail/
+
       - ./docker-data/dms/config/:/tmp/docker-mailserver/
+
       - /etc/localtime:/etc/localtime:ro
+
       - ../certificate:/etc/letsencrypt/live/mail.l2-6.ephec-ti.be/
 
 
