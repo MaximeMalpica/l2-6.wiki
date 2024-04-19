@@ -9,7 +9,7 @@ Voici un listing des différents travaux pratiques effectué :
 * TP5 : Configuration du service web public
 * TP6 : Sécurisation du service web public
 
-Voici un lien vers le fichier db et le fichier web qui sont la base de c'est tp.
+Voici un lien vers les différents fichiers qui sont la base de c'est tp.
 * [DNS](https://github.com/MaximeMalpica/l2-6/wiki/DNS)
 * [WEB](https://github.com/MaximeMalpica/l2-6/wiki/WEB) 
 * [MAIL](https://github.com/MaximeMalpica/l2-6/wiki/mail)
