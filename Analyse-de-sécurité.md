@@ -2,8 +2,8 @@ Groupe : L2-6
 
 Membre : 
 * Malpica Arana Maxime (MaximeMalpica)
-* Nom Prenom (pseudo github)
-* Nom Prenom (pseudo github)
+* Abraham Louis (louis-ab)
+* Jacobs Alexis 
 
 Cours : Administration système et réseau
 
@@ -31,11 +31,18 @@ Le server DNS est un conteneur BIND. Les ports 53 et 853 sont ouverts afin de pe
 
 **3. Le server MAIL**
 
-A COMPLETER.....
+Le serveur mail tourne dans un conteneur Docker aussi créé avec docker compose. Les ports 25 (SMTP), 143 (IMAP4), 465 (ESMTP), 587 (ESMTP) et 993 (IMAP4). Il utilise plusieurs volumes mappés comme ceci :
+      - ./docker-data/dms/mail-data/:/var/mail/
+      - ./docker-data/dms/mail-state/:/var/mail-state/
+      - ./docker-data/dms/mail-logs/:/var/log/mail/
+      - ./docker-data/dms/config/:/tmp/docker-mailserver/
+      - /etc/localtime:/etc/localtime:ro
+      - ../certificate:/etc/letsencrypt/live/mail.l2-6.ephec-ti.be/
+
 
 **4. L'hôte docker (VPS)**
 
-A COMPLETER.....
+VPS appartenant à OVH, qui tourne sous Debian en faisant régulièrement des mises à jour.
 
 ***
 ## Liste des vulnérabilités et menaces pesant sur ces biens
@@ -75,11 +82,33 @@ Le déni de service (DDoS) est une attaque qui submerge un serveur par requêtes
 
 **3. Le server MAIL**
 
-A COMPLETER.....
+1. Confidentialité
+
+La confidentialité peut être rompue à plusieurs endroits : Au poste de la personne qui envoie le mail, au poste de celle qui le reçoit, sur un de leur serveur mail, ou sur les serveurs intermédiaires. Une personne qui réussi à s'introduire sur une de ces machines, ou si le mail est chiffré sur un des postes clients, pourra lire du contenu confidentiel.
+
+2. Intégrité du service
+
+Une atteinte à l'intégrité consiste à soit modifier le contenu d'un mail, soit envoyer un mail en se faisant passer pour un autre client mail (spoofing). L'intégrité peut être brisée par un attaquant qui pénètre sur un des serveurs mail, ou exploite une mauvaise configuration d'un serveur.
+
+3. Disponibilité
+
+- Une attaque DDOS : Un attaquant envoie un nombre important de requêtes qui surcharge le serveur mail.
+
+- Une mauvaise configuration faisant du serveur un Open Relay : le serveur accepte toutes le requêtes de forwarding de mail et peut être utilisé par des acteurs malveillants pour générer du SPAM. Alors en plus du traffic généré notre serveur va être bloqué par les autres pour se défendre du SPAM.
+
+4. SPAM
+
+Il s'agit d'un grand nombre de mails, souvent générés automatiquement, et qui contiennent des pubs ou autres que les utilisateurs ne désirent pas. Il peut avoir un grand impact sur l'espace de stockage et les autres ressources du serveur, et empêcher les utilisateurs d'utiliser efficacement leur boite mail voir les exposer à du pishing.
 
 **4. L'hôte docker (VPS)**
 
-A COMPLETER...
+1. Contrôle d'accès
+
+Comme le serveur Web, le VPS lui-même peut être exploité par des utilisateurs non autorisés. Cela peut ce produire soit parce qu'il n'est pas assez sécurisé du point de vue de la configuration (mot de passe faible etc), soit parce qu'il y a une faille de sécurité dans un des programmes.
+
+2. Logiciel malveillant
+
+Un logiciel malveillant peut effectuer des actions non désirées par l'utilisateur (vol de données, utilisation dans un botnet, etc). Généralement ces logiciels essayent de se camoufler et peuvent donc être difficiles à repérer. Ils peuvent être introduits soit parce qu'on a installé quelque chose depuis une source non fiable, soit parce qu'une source à priori fiable c'est elle-même fait piratée.
 
 ***
 ## Evaluation des risques
