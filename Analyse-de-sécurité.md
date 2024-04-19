@@ -9,7 +9,7 @@ Cours : Administration système et réseau
 
 ***
 ## Schéma
-![image](https://github.com/MaximeMalpica/l2-6/assets/147186523/7672ec22-1c9f-4e22-ac8b-022990c8c3ba)
+![image](https://github.com/MaximeMalpica/l2-6/assets/147186523/adda1907-f3f9-4c2f-a658-e8e2f3dc6171)
 
 ***
 ## Identification des biens à protéger
