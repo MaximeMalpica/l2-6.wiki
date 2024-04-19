@@ -158,7 +158,21 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 
 **1. Le server Web**
 
-A COMPLETER...
+1. DDOS
+
+Installation et configuration d'un pare-feu (ufw) qui laisse passer le traffic des ports dont on a besoin.
+
+2. Attaque par injection
+
+Si on avait des inputs utilisateurs, alors validation des entrées avant de soumettre à la base de données.
+
+3. Mauvais contrôle d'accès
+
+Vérification des configurations et autorisations pour les conteneur Web PHP et SQL, minimisation des accès à la base de données avec un seul réseau la reliant au conteneur PHP.
+
+4. Failles cryptographiques
+
+Mises à jours fréquentes du conteneur et de l'Hôte.
 
 **2. Le server DNS**
 
