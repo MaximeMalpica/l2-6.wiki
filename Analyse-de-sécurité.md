@@ -13,10 +13,7 @@ Cours : Administration système et réseau 2
 
 Dans notre schémas nous trouvons les éléments suivants ;
 
-Notre VPS est accessible via Internet et représenter par le rectangle vert, les serveurs sont gérés par des conteneurs Docker qui tourne sur le vps et sont repris dans le rectangle violet ;
-Les serveurs communiquent via les réseaux dmz et db-net, permettant le bon fonctionnement des sites web et de la base de données.
-Les serveur docker tournant sur notre vps , Il est donc nécessaire d'ajouter un pare-feu pour protéger l’accès à notre vps par les clients, l’accès client au vps est représenter par la flèche orange horizontal, les client peuvent communiquer directement avec le serveur web , dns et mail.
- 
+Notre VPS possédant l'adresse IP 54.37.13.241 est représenter par le rectangle vert et est accessible via Internet, les serveurs sont gérés par des conteneurs Docker qui tourne sur le vps et sont repris dans le rectangle violet. Le serveur WEB communique avec le PHP via les réseaux dmz et le PHP communique avec la DB via le réseaux db-net. Le VPS est aussi protégé par un pare-feu. Les clients peuvent communiquer directement avec le serveur web , dns et mail. Les servers possèdent des ports ouverts qui sont précisé dans les rectangle orange.
 
 ***
 ## Identification des biens à protéger
