@@ -176,15 +176,53 @@ Mises à jours fréquentes du conteneur et de l'Hôte.
 
 **2. Le server DNS**
 
-A COMPLETER...
+1. DDOS
+
+Intallation d'un pare-feu, voir Web.
+
+2. Cache Poisoning
+
+Mise en place de DNSSEC et vérification de son fonctionnement grâce à des outils en ligne, suivant le TP4.
+
+3. ID Spoofing
+
+Authentification par DNSSEC, voir Cache Poisoning.
 
 **3. Le server MAIL**
 
-A COMPLETER...
+1. Confidentialité
+
+Chiffrement TLS pour les communications entre machines mis en place par la configuration du container. Le chiffrement de bout en bout est à mettre en place par les clients.
+
+2. Intégrité des mails
+
+Configuration SPF de DKIM dans le conteneur. Chiffrement de bout en bout et signatures cryptographiques à mettre en place par les clients.
+
+3. Intégrité du serveur
+
+Vérification des configurations du conteneur mail, mises à jour.
+
+4. Déni de service
+
+Pour l'instant pas de contre-mesure à par le pare-feu du VPS car risque faible.
+
+5. Mauvaise configuration du serveur
+
+Mise en place de SPF dans le DNS, vérification de la configuration.
+
+6. SPAM
+
+Activation de SpamAssassin dans la configuration du conteneur.
  
 **4. L'hôte docker (VPS)**
 
-A COMPLETER...
+1. Accès non autorisé
+
+Mises à jour du système Debian, login par clé SSH, pare feu ufw.
+
+2. Malware
+
+Isolation des services par Docker, on installe des logiciels uniquement par docker hub et les dépots de Debian.
 
 ## Prévisions des risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
 
