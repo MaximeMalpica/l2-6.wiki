@@ -8,8 +8,9 @@ Membre :
 Cours : Administration système et réseau 2
 
 ***
-## Schéma
+## Schéma réseau
 ![image](https://github.com/MaximeMalpica/l2-6/assets/147186523/adda1907-f3f9-4c2f-a658-e8e2f3dc6171)
+Ce schéma réseau regroupe etc.....
 
 ***
 ## Identification des biens à protéger
