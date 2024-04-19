@@ -138,7 +138,14 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 
 **3. Le server MAIL**
 
-A COMPLETER...
+| # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
+|---|---------------------------|-------------|--------|----------------------|--------------------|
+| 1 | Confidentialité           | Moyenne     | Moyen  | Moyen                | Chiffrement TLS, chiffrement de bout en bout. |
+| 2 | Intégrité des mails       | Faible      | Fort   | Moyen                | Chiffrement, signatures cryptographiques. |
+| 3 | Intégrité du serveur      | Moyenne     | Fort   | Élevé                | Vérification des configuration, bonnes pratiques de sécurité. |
+| 4 | Déni de service           | Moyenne     | Faible | Faible               | Système de surveillance, blocage des adresses. |
+| 5 | Mauvaise configuration    | Moyenne     | Moyen  | Moyen                | Vérification des configurations, tests. |
+| 6 | SPAM                      | Élevée      | Faible | Moyen                | Filtres. |
  
 **4. L'hôte docker (VPS)**
 
