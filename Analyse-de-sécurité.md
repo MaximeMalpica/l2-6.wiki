@@ -149,7 +149,10 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
  
 **4. L'hôte docker (VPS)**
 
-A COMPLETER...
+| # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
+|---|---------------------------|-------------|--------|----------------------|--------------------|
+| 1 | Accès non autorisé | Faible | Fort | Moyen | Mises à jour régulières, vérification des configurations de sécurité, pare-feu, clé SSH. |
+| 2 | Malware | Moyenne | Fort | Élevé | Isolation des services, vérification des sources de logiciel. |
 
 ## Choix et mise en oeuvre des contre-mesures pour contrer les risques
 
