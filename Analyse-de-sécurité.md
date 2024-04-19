@@ -13,29 +13,9 @@ Cours : Administration système et réseau 2
 
 Dans notre schémas nous trouvons les éléments suivants ;
 
-1. Serveur WEB :
-        Le Serveur WEB héberge des sites web via Nginx et PHP.
-        Il est connecté au réseau dmz.
-        Les connexions entrantes HTTP (port 80) et HTTPS (port 443) sont gérées par ce serveur.
-        Il communique avec le Serveur PHP via le réseau dmz.
-
-2. Serveur PHP :
-        Le Serveur PHP exécute le code PHP des sites web.
-        Il est connecté aux réseaux dmz et db-net.
-        Les pages PHP des sites web sont récupérées via un volume partagé.
-
-3. Serveur BDD (MariaDB) :
-        Le Serveur BDD gère la base de données MariaDB.
-        Il est connecté au réseau db_net.
-        Les données de configuration et de création de la base de données sont transférées via des volumes.
-
-4. Flux de Communication :
-        Les requêtes HTTP/HTTPS des clients arrivent au Serveur WEB.
-        Le Serveur WEB traite ces requêtes et communique avec le Serveur PHP.
-        Le Serveur PHP accède à la base de données via la BDD pour récupérer ou stocker des données.
-
+Notre VPS est accessible via Internet et représenter par le rectangle vert, les serveurs sont gérés par des conteneurs Docker qui tourne sur le vps et sont repris dans le rectangle violet ;
 Les serveurs communiquent via les réseaux dmz et db-net, permettant le bon fonctionnement des sites web et de la base de données.
-Les serveur docker tournant sur notre vps , Il est donc nécessaire d'ajouter un pare-feu pour protéger l’accès à notre vps.
+Les serveur docker tournant sur notre vps , Il est donc nécessaire d'ajouter un pare-feu pour protéger l’accès à notre vps par les clients, l’accès client au vps est représenter par la flèche orange horizontal, les client peuvent communiquer directement avec le serveur web , dns et mail.
  
 
 ***
