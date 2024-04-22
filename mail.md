@@ -72,12 +72,8 @@ compose.yaml :
 
 ### Certificat TLS
 
-Nous avons réutilisé le certificat du TP web, le serveur mail trouve bien le certificat.
-
-### lancement du serveur
-
-le serveur se lance et on y a ajouté deux adresses.
+Nous avons réutilisé le certificat du TP web grâce au volume sur /etc/letsencrypt/live/mail.l2-6.ephec-ti.be/, le serveur mail trouve bien le certificat.
 
 ### test du serveur
 
-pour l'instant thunderbird n'arrive pas à se connecter.
+On peut envoyer et recevoir des mails depuis le serveur avec thunderbird
