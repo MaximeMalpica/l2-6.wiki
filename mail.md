@@ -76,4 +76,4 @@ Nous avons réutilisé le certificat du TP web grâce au volume sur /etc/letsenc
 
 ### test du serveur
 
-On peut envoyer et recevoir des mails depuis le serveur avec thunderbird
+On peut envoyer et recevoir des mails depuis le serveur avec thunderbird, par exemple avec l'adresse créée test2@l2-6.ephec-ti.be
