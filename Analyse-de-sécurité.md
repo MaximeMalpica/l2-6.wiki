@@ -177,14 +177,8 @@ Vérification des configurations et autorisations pour les conteneur Web PHP et 
 
 4. Failles cryptographiques 
 
--Serveur Web : Utilisation pour NGINX d'algorithmes de chiffrement modernes et sécurisés telle que (TLS v1.3), vérifier la validité et la robustesse des certificat utilisé par le serveur web et en assuré la mises a jour. 
+Utilisation pour NGINX d'algorithmes de chiffrement modernes et sécurisés telle que (TLS v1.3), vérifier la validité et la robustesse des certificat utilisé par le serveur web et en assuré la mises a jour. 
 Désactivé les protocoles obsolètes.
-
--Serveur Mail :
-Utilisation de certificat suffisamment robuste correctement configurer pour les protocole (SMTP),(ESMTP) (IMAP4).
-
--Hôte(s) :
-Maintenance des logiciels de l'hôte à jour avec les dernières mises à jour de sécurité, (le système d'exploitation de l'hôte, la configuration Docker de l'hôte, ...).
 
 ### **2. Le server DNS**
 
@@ -225,6 +219,10 @@ Mise en place de SPF dans le DNS, vérification de la configuration.
 6. SPAM
 
 Activation de SpamAssassin dans la configuration du conteneur.
+
+7. Failles cryptographiques
+
+Utilisation de certificat suffisamment robuste correctement configurer pour les protocole (SMTP),(ESMTP) (IMAP4).
  
 ### **4. L'hôte docker (VPS)**
 
@@ -255,6 +253,7 @@ Redémarrage des conteneurs après comprendre et corriger la faille.
 4. Failles cryptographiques
 
 Peu probable ; comprendre la faille et mise à jour des configurations ou logiciels.
+Maintenance des logiciels de l'hôte à jour avec les dernières mises à jour de sécurité, (le système d'exploitation de l'hôte, la configuration Docker de l'hôte, ...).
 
 **2. Le server DNS**
 
