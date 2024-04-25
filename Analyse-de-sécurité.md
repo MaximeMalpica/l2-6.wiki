@@ -222,13 +222,14 @@ Activation de SpamAssassin dans la configuration du conteneur.
 
 7. Failles cryptographiques
 
-Utilisation de certificat suffisamment robuste correctement configurer pour les protocole (SMTP),(ESMTP) (IMAP4).
+Utilisation de certificat suffisamment robuste et correctement configurer pour les protocole (SMTP),(ESMTP) (IMAP4).
  
 ### **4. L'hôte docker (VPS)**
 
 1. Accès non autorisé
 
 Mises à jour du système Debian, login par clé SSH, pare feu ufw.
+Configuration de Fail2Ban pour la prévention des intrusions au niveau de l'hôte.
 
 2. Malware
 
