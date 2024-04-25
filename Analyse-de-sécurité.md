@@ -67,8 +67,10 @@ Un mauvais contrôle d'accès sur un serveur web peut permettre à des utilisate
 
 3. Failles cryptographiques
 
-Une faille cryptographique sur un serveur Web est une faiblesse de sécurité qui compromet la confidentialité et l'intégrité des données échangées entre le serveur et les clients, la compromission de la clé privée du certificat TLS pourrait permettre à un attaquant de se faire passer pour le serveur légitime;
-Voici les facteurs pouvant entraîner cette vulnérabilité : utilisation de protocoles obsolètes ou vulnérables, paramètres de chiffrement faibles ou mal configurés, absence total de chiffrement.
+Une faille cryptographique sur un serveur est une faiblesse de sécurité qui compromet la confidentialité et l'intégrité des données échangées entre le serveur et les clients, la compromission de la clé privée du certificat TLS pourrait permettre à un attaquant de se faire passer pour le serveur légitime;
+Facteurs de risque : utilisation de protocoles obsolètes ou vulnérables, paramètres de chiffrement faibles ou mal configurés, absence total de chiffrement.
+
+
 
 4. Attaque par injection
 
@@ -173,10 +175,16 @@ Si on avait des inputs utilisateurs, alors validation des entrées avant de soum
 
 Vérification des configurations et autorisations pour les conteneur Web PHP et SQL, minimisation des accès à la base de données avec un seul réseau la reliant au conteneur PHP.
 
-4. Failles cryptographiques
+4. Failles cryptographiques 
 
-Utilisation d'algorithmes de chiffrement modernes et sécurisés telle que (TLS v1.3) et en assuré la mises a jour.
-Maintenir les logicielles des conteneurs Docker et de l'hôte à jour avec les dernière mise a jour de sécurité.
+-Serveur Web : Utilisation pour NGINX d'algorithmes de chiffrement modernes et sécurisés telle que (TLS v1.3), vérifier la validité et la robustesse des certificat utilisé par le serveur web et en assuré la mises a jour. 
+Désactivé les protocoles obsolètes.
+
+-Serveur Mail :
+Utilisation de certificat suffisamment robuste correctement configurer pour les protocole (SMTP),(ESMTP) (IMAP4).
+
+-Hôte(s) :
+Maintenance des logiciels de l'hôte à jour avec les dernières mises à jour de sécurité, (le système d'exploitation de l'hôte, la configuration Docker de l'hôte, ...).
 
 **2. Le server DNS**
 
