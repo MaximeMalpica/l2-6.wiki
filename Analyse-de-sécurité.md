@@ -67,7 +67,8 @@ Un mauvais contrôle d'accès sur un serveur web peut permettre à des utilisate
 
 3. Failles cryptographiques
 
-Une faille cryptographique sur un serveur Web est une faiblesse de sécurité qui compromet la confidentialité et l'intégrité des données échangées entre le serveur et les clients. Voici les facteurs pouvant entraîner cette vulnérabilité : utilisation de protocoles obsolètes ou vulnérables, paramètres de chiffrement faibles ou mal configurés, absence total de chiffrement.
+Une faille cryptographique sur un serveur Web est une faiblesse de sécurité qui compromet la confidentialité et l'intégrité des données échangées entre le serveur et les clients, la compromission de la clé privée du certificat TLS pourrait permettre à un attaquant de se faire passer pour le serveur légitime;
+Voici les facteurs pouvant entraîner cette vulnérabilité : utilisation de protocoles obsolètes ou vulnérables, paramètres de chiffrement faibles ou mal configurés, absence total de chiffrement.
 
 4. Attaque par injection
 
@@ -174,7 +175,8 @@ Vérification des configurations et autorisations pour les conteneur Web PHP et 
 
 4. Failles cryptographiques
 
-Mises à jours fréquentes du conteneur et de l'Hôte.
+Utilisation d'algorithmes de chiffrement modernes et sécurisés telle que (TLS v1.3) et en assuré la mises a jour.
+Maintenir les logicielles des conteneurs Docker et de l'hôte à jour avec les dernière mise a jour de sécurité.
 
 **2. Le server DNS**
 
