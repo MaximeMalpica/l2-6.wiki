@@ -11,7 +11,7 @@ Cours : Administration système et réseau 2
 ## Schéma réseau
 ![image](https://github.com/MaximeMalpica/l2-6/assets/147186523/adda1907-f3f9-4c2f-a658-e8e2f3dc6171)
 
-Le schéma réseau représente les connexions et éléments actif sur le VPS. Notre VPS possédant l'adresse IP 54.37.13.241 est représenter par le rectangle vert et est accessible via Internet, les serveurs sont gérés par des conteneurs Docker qui tourne sur le vps et sont repris dans le rectangle violet. Le serveur WEB communique avec le PHP via les réseaux dmz et le PHP communique avec la DB via le réseaux db-net. Le VPS est aussi protégé par un pare-feu. Les clients peuvent communiquer directement avec le serveur web , dns et mail. Les servers possèdent des ports ouverts qui sont précisé dans les rectangle orange.
+Le schéma réseau représente les connexions et éléments actif sur le VPS. Notre VPS possédant l'adresse IP 54.37.13.241 est représenter par le rectangle vert et est accessible via Internet, les serveurs sont gérés par des conteneurs Docker qui tourne sur le vps et sont repris dans le rectangle violet. Le serveur WEB communique avec le PHP via les réseaux dmz et le PHP communique avec la DB via le réseaux db-net. Le VPS est aussi protégé par un pare-feu. Les clients peuvent communiquer directement avec le serveur web , dns et mail. Les serveurs possèdent des ports publiés qui sont précisés dans les rectangles oranges.
 
 ***
 ## Identification des biens à protéger
@@ -19,7 +19,7 @@ Le schéma réseau représente les connexions et éléments actif sur le VPS. No
 
 Le server WEB contient plusieurs conteneurs Docker tous crée via un docker compose.
 
-1. Container NGINX, celui ci possède des ports ouverts pour les connexions HTTP et HTTPS (80 et 443 respectivement). Il est connecté a un network 'dmz' pour la communication avec le container PHP. Il possède un volume contenant les certificats TLS et un autre volume contenant les pages HTML des sites web.
+1. Container NGINX, celui ci possède des ports publiés pour les connexions HTTP et HTTPS (80 et 443 respectivement). Il est connecté a un network 'dmz' pour la communication avec le container PHP. Il possède un volume contenant les certificats TLS et un autre volume contenant les pages HTML des sites web.
 
 2. Container PHP, ce container est connecté aux network 'dmz' et 'db-net. Un volume est également configuré pour récupérer les pages PHP des sites web.
 
