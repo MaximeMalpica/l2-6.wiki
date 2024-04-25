@@ -15,7 +15,8 @@ Le schéma réseau représente les connexions et éléments actif sur le VPS. No
 
 ***
 ## Identification des biens à protéger
-**1. Le server Web**
+
+### **1. Le server Web**
 
 Le server WEB contient plusieurs conteneurs Docker tous crée via un docker compose.
 
@@ -27,11 +28,11 @@ Le server WEB contient plusieurs conteneurs Docker tous crée via un docker comp
 
 Tout ces containers permettent le bon fonctionnement de deux sites web : www.l1-1.ephec-ti.be et blog.l1-1.ephec-ti.be
 
-**2. Le server DNS**
+### **2. Le server DNS**
 
 Le server DNS est un conteneur BIND. Les ports 53 et 853 sont ouverts afin de permettre la gestion du DNS sur le réseau, le port 53 utilisé pour le DNS standard et le port 853 utilisé pour une version sécurisée.
 
-**3. Le server MAIL**
+### **3. Le server MAIL**
 
 Le serveur mail tourne dans un conteneur Docker aussi créé avec docker compose. Les ports 25 (SMTP), 143 (IMAP4), 465 (ESMTP), 587 (ESMTP) et 993 (IMAP4). Il utilise plusieurs volumes mappés comme ceci :
 
@@ -48,14 +49,14 @@ Le serveur mail tourne dans un conteneur Docker aussi créé avec docker compose
       - ../certificate:/etc/letsencrypt/live/mail.l2-6.ephec-ti.be/
 
 
-**4. L'hôte docker (VPS)**
+### **4. L'hôte docker (VPS)**
 
 VPS appartenant à OVH, qui tourne sous Debian en faisant régulièrement des mises à jour.
 
 ***
 ## Liste des vulnérabilités et menaces pesant sur ces biens
 
-**1. Le server Web**
+### **1. Le server Web**
 
 1. DOS (Denial Of Service)
 
@@ -76,7 +77,7 @@ Facteurs de risque : utilisation de protocoles obsolètes ou vulnérables, param
 
 Une attaque par injection sur un serveur web permet d'exploiter des failles de sécurité dans les applications web. Elle implique l'insertion de code malveillant, souvent en langage SQL. Cela peut permettre aux attaquants d'exécuter des commandes malveillantes directement sur la base de données lié a ce server web, compromettant ainsi la sécurité et l'intégrité des données stockées. Voici les facteurs pouvant entraîner cette vulnérabilité : absence de contrôle des données saisies par l'utilisateur.
 
-**2. Le server DNS**
+### **2. Le server DNS**
 
 1. L'ID Spoofing
 
@@ -91,7 +92,7 @@ Le cache poisoning DNS est une attaque malveillante qui corromps les données st
 
 Le déni de service (DDoS) est une attaque qui submerge un serveur par requêtes, le server est donc en incapacité de répondre aux demandes légitimes. Voici les facteurs pouvant entraîner cette vulnérabilité : amplification DNS, absence de filtrage des paquets, anque de protection contre les attaques par déni de service du côté fournisseur.
 
-**3. Le server MAIL**
+### **3. Le server MAIL**
 
 1. Confidentialité
 
@@ -111,7 +112,7 @@ Une atteinte à l'intégrité consiste à soit modifier le contenu d'un mail, so
 
 Il s'agit d'un grand nombre de mails, souvent générés automatiquement, et qui contiennent des pubs ou autres que les utilisateurs ne désirent pas. Il peut avoir un grand impact sur l'espace de stockage et les autres ressources du serveur, et empêcher les utilisateurs d'utiliser efficacement leur boite mail voir les exposer à du pishing.
 
-**4. L'hôte docker (VPS)**
+### **4. L'hôte docker (VPS)**
 
 1. Contrôle d'accès
 
@@ -124,7 +125,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 ***
 ## Evaluation des risques
 
-**1. Le server Web**
+### **1. Le server Web**
 
 | # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
 |---|---------------------------|-------------|--------|----------------------|--------------------|
@@ -133,7 +134,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 | 3 | Mauvais contrôle d'accès | Moyenne     | Élevé  | Élevé                | Gestion rigoureuse des autorisations. |
 | 4 | Failles cryptographiques | Faible      | Moyen  | Moyen                | Mise à jour régulière des algorithmes de chiffrement. |
 
-**2. Le server DNS**
+### **2. Le server DNS**
 
 | # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
 |---|---------------------------|-------------|--------|----------------------|--------------------|
@@ -141,7 +142,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 | 2 | Cache Poisoning           | Faible      | Fort   | Moyen                | Mise en place de DNSSEC pour sécuriser les enregistrements DNS. |
 | 3 | L'ID Spoofing              | Faible      | Moyen  | Faible               | Utilisation de DNSSEC pour l'authentification des réponses DNS. |
 
-**3. Le server MAIL**
+### **3. Le server MAIL**
 
 | # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
 |---|---------------------------|-------------|--------|----------------------|--------------------|
@@ -152,7 +153,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 | 5 | Mauvaise configuration    | Moyenne     | Moyen  | Moyen                | Vérification des configurations, tests. |
 | 6 | SPAM                      | Élevée      | Faible | Moyen                | Filtres. |
  
-**4. L'hôte docker (VPS)**
+### **4. L'hôte docker (VPS)**
 
 | # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
 |---|---------------------------|-------------|--------|----------------------|--------------------|
@@ -242,7 +243,7 @@ Isolation des services par Docker, on installe des logiciels uniquement par dock
 
 ## Prévisions des risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
 
-**1. Le server Web**
+### **1. Le server Web**
 
 1. DDOS
 
@@ -261,7 +262,7 @@ Redémarrage des conteneurs après comprendre et corriger la faille.
 Peu probable ; comprendre la faille et mise à jour des configurations ou logiciels.
 Maintenance des logiciels de l'hôte à jour avec les dernières mises à jour de sécurité, (le système d'exploitation de l'hôte, la configuration Docker de l'hôte, ...).
 
-**2. Le server DNS**
+### **2. Le server DNS**
 
 1. DDOS
 
@@ -275,7 +276,7 @@ Peu probable mais dans ce cas, effacer/désactiver le cache DNS.
 
 Peu probable. Vérification de l'authentification DNSSEC et autres configurations.
 
-**3. Le server MAIL**
+### **3. Le server MAIL**
 
 1. Confidentialité et intégrité des mails
 
@@ -297,7 +298,7 @@ Risque toujours présent. Mise hors ligne et correction de la configuration.
 
 À surveiller. Réglage plus strict des filtres.
  
-**4. L'hôte docker (VPS)**
+### **4. L'hôte docker (VPS)**
 
 1. Accès non autorisé
 
@@ -309,18 +310,18 @@ Si Malware détecté, réinstallation du système, à voir avec le fournisseur e
 
 ## Evaluation et maintien des contre-mesures
 
-**1. Le server Web**
+### **1. Le server Web**
 
 Étant donné que notre site ne permet pas d'input des utilisateurs les contre-mesure ici semblent suffisantes. On veillera quand même à garder les logociels à jour.
 
-**2. Le server DNS**
+### **2. Le server DNS**
 
 Le bon fonctionnement du DNS et du pare-feu doivent être régulièrement vérifier. DNSSEC offre une assez bonne protection.
 
-**3. Le server MAIL**
+### **3. Le server MAIL**
 
 C'est probablement le plus à surveiller car il y a plus d'interactions avec l'extérieur. On vérifie régulièrement l'état et les données du serveur.
  
-**4. L'hôte docker (VPS)**
+### **4. L'hôte docker (VPS)**
 
 À surveiller de près car tous les services dépendent de lui. Mises à jour régulières.
