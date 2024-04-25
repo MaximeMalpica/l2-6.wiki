@@ -186,7 +186,7 @@ Utilisation de certificat suffisamment robuste correctement configurer pour les 
 -Hôte(s) :
 Maintenance des logiciels de l'hôte à jour avec les dernières mises à jour de sécurité, (le système d'exploitation de l'hôte, la configuration Docker de l'hôte, ...).
 
-**2. Le server DNS**
+### **2. Le server DNS**
 
 1. DDOS
 
@@ -200,7 +200,7 @@ Mise en place de DNSSEC et vérification de son fonctionnement grâce à des out
 
 Authentification par DNSSEC, voir Cache Poisoning.
 
-**3. Le server MAIL**
+### **3. Le server MAIL**
 
 1. Confidentialité
 
@@ -226,7 +226,7 @@ Mise en place de SPF dans le DNS, vérification de la configuration.
 
 Activation de SpamAssassin dans la configuration du conteneur.
  
-**4. L'hôte docker (VPS)**
+### **4. L'hôte docker (VPS)**
 
 1. Accès non autorisé
 
