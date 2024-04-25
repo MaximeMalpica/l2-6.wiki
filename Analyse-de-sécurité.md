@@ -9,7 +9,6 @@ Cours : Administration système et réseau 2
 
 ***
 ## Schéma réseau
-![image](https://github.com/MaximeMalpica/l2-6/assets/147186523/adda1907-f3f9-4c2f-a658-e8e2f3dc6171)
 ![Schéma de l'administration](https://github.com/Ajkll/Project_transversal/blob/main/image-admin2.png)
 
 Le schéma réseau représente les connexions et éléments actif sur le VPS. Notre VPS possédant l'adresse IP 54.37.13.241 est représenter par le rectangle vert et est accessible via Internet, les serveurs sont gérés par des conteneurs Docker qui tourne sur le vps et sont repris dans le rectangle violet. Le serveur WEB communique avec le PHP via les réseaux dmz et le PHP communique avec la DB via le réseaux db-net. Le VPS est aussi protégé par un pare-feu. Les clients peuvent communiquer directement avec le serveur web , dns et mail. Les serveurs possèdent des ports publiés qui sont précisés dans les rectangles oranges.
