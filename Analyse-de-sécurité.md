@@ -180,6 +180,11 @@ Vérification des configurations et autorisations pour les conteneur Web PHP et 
 Utilisation pour NGINX d'algorithmes de chiffrement modernes et sécurisés telle que (TLS v1.3), vérifier la validité et la robustesse des certificat utilisé par le serveur web et en assuré la mises a jour. 
 Désactivé les protocoles obsolètes.
 
+5. https
+
+Configuration de HTTPS avec un certificat SSL/TLS valide.
+Redirection du trafic HTTP vers HTTPS.
+
 ### **2. Le server DNS**
 
 1. DDOS
