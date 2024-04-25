@@ -159,9 +159,9 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 | 1 | Accès non autorisé | Faible | Fort | Moyen | Mises à jour régulières, vérification des configurations de sécurité, pare-feu, clé SSH. |
 | 2 | Malware | Moyenne | Fort | Élevé | Isolation des services, vérification des sources de logiciel. |
 
-## Choix et mise en oeuvre des contre-mesures pour contrer les risques
+# **Choix et mise en oeuvre des contre-mesures pour contrer les risques**
 
-**1. Le server Web**
+### **1. Le server Web**
 
 1. DDOS
 
