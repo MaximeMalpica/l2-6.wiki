@@ -278,11 +278,11 @@ Bien que des mesures de sécurité soient mises en place sur l'hôte Docker (VPS
 
 4. Défaut de l'hébergeur et ses intervenants
 
-Peu probable ; Néanmoins l'hébergeur (OVH) ou des intervenants (contracteur de ovh) peuvent être la source de Failles de sécurité, leaks de données, performances réduites, ect
+Peu probable ; Néanmoins l'hébergeur (OVH) ou des intervenants (contracteur de ovh) peuvent être la source de Failles de sécurité, leaks de données, performances réduites, ect ; il peut être envisageable de ne pas héberger tous les biens chez le même fournisseur et éventuellement héberger en local se qui peut l’être pour réduire le risque de potentielle fuites d'informations .   
 
 5. Défaut physique du matérielle
 
-Peu probable également ; Le matérielles pouvant subir des problèmes telle que des incendie , problèmes réseau , ect ; les impactes peuvent se faire ressentir sur la sécurisation de nos biens ; une solution simple qui peut ne pas toujours suffire est d'assurer la redondance du matérielle (avoir tout en quantités suffisante pour évités les single point of failur/ la surcharge du matérielles )
+Peu probable également ; Le matérielles pouvant subir des problèmes telle que des incendie , problèmes réseau , ect ; les impactes peuvent se faire ressentir sur la sécurisation de nos biens ; une solution simple qui peut ne pas toujours suffire est d'assurer la redondance du matérielle (avoir tout en quantités suffisante pour évités les single point of failur/ la surcharge du matérielles ); de manière générale des servers de backup et des procédures strictes et tester doivent être mise en place pour limités l'impacte de telle situation. 
 
 
 ## Evaluation et maintien des contre-mesures
@@ -302,5 +302,4 @@ C'est probablement le plus à surveiller car il y a plus d'interactions avec l'e
 ### **4. L'hôte docker (VPS)**
 
 À surveiller de près car tous les services dépendent de lui. Mises à jour régulières.
-
 
