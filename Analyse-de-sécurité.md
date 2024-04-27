@@ -133,6 +133,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 | 2 | Attaque par injection     | Moyenne     | Très Élevé | Élevé           | Validation stricte des entrées utilisateur. |
 | 3 | Mauvais contrôle d'accès | Moyenne     | Élevé  | Élevé                | Gestion rigoureuse des autorisations. |
 | 4 | Failles cryptographiques | Faible      | Moyen  | Moyen                | Mise à jour régulière des algorithmes de chiffrement. |
+| 5 | Https Confiance des Utilisateurs envers votre Site Web | Faible      | Fort  | Faible              | Mise à jour régulière, Configuration de HTTPS avec un certificat SSL/TLS valide |
 
 ### **2. Le server DNS**
 
