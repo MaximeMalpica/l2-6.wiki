@@ -254,11 +254,9 @@ Isolation des services par Docker, on installe des logiciels uniquement par dock
 
 ## Prévisions des risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
 
-### **1. Le server Web**
-
 1. DDOS
 
-Si une attaque DDOS surcharge malgré tout notre serveur WEB, mise hors ligne de celui-ci pour maintenir les autres services, vérification des contres-mesures et éventuellement blocages de certaines connections, améliorer la configuration de fail2ban.
+Si une attaque DDOS surcharge malgré tout notre serveur WEB,MAIL ou DNS, mise hors ligne du service en question pour maintenir les autres services, vérification des contres-mesures et éventuellement blocages de certaines connections, améliorer la configuration de fail2ban.
 
 2. Failles zero-day 
 
@@ -277,51 +275,6 @@ Peu probable ; Néanmoins l'hébergeur (OVH) ou des intervenants (contracteur de
 
 Peu probable également ; Le matérielles pouvant subir des problèmes telle que des incendie , problèmes réseau , ect ; les impactes peuvent se faire ressentir sur la sécurisation de nos biens ; une solution simple qui peut ne pas toujours suffire est d'assurer la redondance du matérielle (avoir tout en quantités suffisante pour évités les single point of failur/ la surcharge du matérielles )
 
-### **2. Le server DNS**
-
-1. DDOS
-
-Voir Web.
-
-2. Cache Poisoning
-
-Peu probable mais dans ce cas, effacer/désactiver le cache DNS.
-
-3. ID Spoofing
-
-Peu probable. Vérification de l'authentification DNSSEC et autres configurations.
-
-### **3. Le server MAIL**
-
-1. Confidentialité et intégrité des mails
-
-Avertissement des utilisateurs du risque, en leur demandent de chiffrer leurs mails si ils sont très confidentiels. Vérification du TLS. Éventuellement mise hors ligne en attendant.
-
-2. Intégrité du serveur
-
-Toujours à surveiller. Si incident, réinstallation du container mail et vérification de sa sécurité.
-
-3. Déni de service
-
-S'il y a déni de service, mise hors ligne du container mail en attendant de pouvoir régler le problème.
-
-4. Mauvaise configuration du serveur
-
-Risque toujours présent. Mise hors ligne et correction de la configuration.
-
-5. SPAM
-
-À surveiller. Réglage plus strict des filtres.
- 
-### **4. L'hôte docker (VPS)**
-
-1. Accès non autorisé
-
-Peu probable mais impact élevé. Reconfiguration des clés SSH, analyse du problème, vérification du pare-feu.
-
-2. Malware
-
-Si Malware détecté, réinstallation du système, à voir avec le fournisseur et professeurs.
 
 ## Evaluation et maintien des contre-mesures
 
