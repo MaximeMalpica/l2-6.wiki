@@ -266,7 +266,7 @@ Pas de donnée utilisateur pour l'instant donc pas de risque.
 
 3. Mauvais contrôle d'accès
 
-Redémarrage des conteneurs après comprendre et corriger la faille.
+Redémarrage des conteneurs ; comprendre et corriger la faille.
 
 4. Failles cryptographiques
 
