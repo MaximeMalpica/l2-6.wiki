@@ -94,7 +94,7 @@ Le cache poisoning DNS est une attaque malveillante qui corromps les données st
 
 3. Déni de service (DDOS)
 
-Le déni de service (DDoS) est une attaque qui submerge un serveur par requêtes, le server est donc en incapacité de répondre aux demandes légitimes. Voici les facteurs pouvant entraîner cette vulnérabilité : amplification DNS, absence de filtrage des paquets, anque de protection contre les attaques par déni de service du côté fournisseur.
+Le déni de service (DDoS) est une attaque qui submerge un serveur par requêtes, le server est donc en incapacité de répondre aux demandes légitimes. Voici les facteurs pouvant entraîner cette vulnérabilité : amplification DNS, absence de filtrage des paquets, manque de protection contre les attaques par déni de service du côté fournisseur.
 
 ### **3. Le server MAIL**
 
@@ -138,7 +138,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 
 | # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
 |---|---------------------------|-------------|--------|----------------------|--------------------|
-| 1 | DOS (Denial Of Service)  | Élevée      | Élevé  | Très Élevé           | Utilisation d'un pare-feu pour filtrer le trafic entrant. |
+| 1 | DOS (Denial Of Service)  | Élevée      | Élevé  | Très Élevé           | Utilisation d'un pare-feu pour filtrer le trafic entrant/configuration de fail2ban |
 | 2 | Attaque par injection     | Moyenne     | Très Élevé | Élevé           | Validation stricte des entrées utilisateur. |
 | 3 | Mauvais contrôle d'accès | Moyenne     | Élevé  | Élevé                | Gestion rigoureuse des autorisations. |
 | 4 | Failles cryptographiques | Faible      | Moyen  | Moyen                | Mise à jour régulière des algorithmes de chiffrement. |
@@ -177,7 +177,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 
 1. DDOS
 
-Installation et configuration d'un pare-feu (ufw) qui laisse passer le traffic des ports dont on a besoin.
+Installation et configuration d'un pare-feu (ufw) qui laisse passer le trafic des ports dont on a besoin.
 
 2. Attaque par injection
 
@@ -258,20 +258,24 @@ Isolation des services par Docker, on installe des logiciels uniquement par dock
 
 1. DDOS
 
-Si une attaque DDOS surcharge malgré tout notre serveur WEB, mise hors ligne de celui-ci pour maintenir les autres services, vérification des contres-mesures et éventuellement blocages de certaines connections.
+Si une attaque DDOS surcharge malgré tout notre serveur WEB, mise hors ligne de celui-ci pour maintenir les autres services, vérification des contres-mesures et éventuellement blocages de certaines connections, améliorer la configuration de fail2ban.
 
-2. Attaque par injection
+2. Failles zero-day 
 
-Pas de donnée utilisateur pour l'instant donc pas de risque.
+Ces vulnérabilités, qui ne sont pas encore connues ou pour lesquelles aucun correctif n'a été publié, représentent un risque résiduel important.
+Ces faille nécessitent une amélioration continue , il faut donc rester à l’écoutes des correctifs et conseilles spécifiques pour la correction/limiter l'impacte de chaque nouvelles failles qui viendrais à être découvertes .
 
-3. Mauvais contrôle d'accès
+3. Compromission de l'hôte 
 
-Redémarrage des conteneurs ; comprendre et corriger la faille.
+Bien que des mesures de sécurité soient mises en place sur l'hôte Docker (VPS), il existe toujours un risque résiduel de compromission de l'hôte par le biais de failles de sécurité non détectées ou de pratiques de sécurité inadéquates.
 
-4. Failles cryptographiques
+4. Défaut de l'hébergeur et ses intervenants
 
-Peu probable ; comprendre la faille et mise à jour des configurations ou logiciels.
-Maintenance des logiciels de l'hôte à jour avec les dernières mises à jour de sécurité, (le système d'exploitation de l'hôte, la configuration Docker de l'hôte, ...).
+Peu probable ; Néanmoins l'hébergeur (OVH) ou des intervenants (contracteur de ovh) peuvent être la source de Failles de sécurité, leaks de données, performances réduites, ect
+
+5. Défaut physique du matérielle
+
+Peu probable également ; Le matérielles pouvant subir des problèmes telle que des incendie , problèmes réseau , ect ; les impactes peuvent se faire ressentir sur la sécurisation de nos biens ; une solution simple qui peut ne pas toujours suffire est d'assurer la redondance du matérielle (avoir tout en quantités suffisante pour évités les single point of failur/ la surcharge du matérielles )
 
 ### **2. Le server DNS**
 
@@ -336,3 +340,5 @@ C'est probablement le plus à surveiller car il y a plus d'interactions avec l'e
 ### **4. L'hôte docker (VPS)**
 
 À surveiller de près car tous les services dépendent de lui. Mises à jour régulières.
+
+
