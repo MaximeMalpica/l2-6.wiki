@@ -77,7 +77,7 @@ Facteurs de risque : utilisation de protocoles obsolètes ou vulnérables, param
 
 Une attaque par injection sur un serveur web permet d'exploiter des failles de sécurité dans les applications web. Elle implique l'insertion de code malveillant, souvent en langage SQL. Cela peut permettre aux attaquants d'exécuter des commandes malveillantes directement sur la base de données lié a ce server web, compromettant ainsi la sécurité et l'intégrité des données stockées. Voici les facteurs pouvant entraîner cette vulnérabilité : absence de contrôle des données saisies par l'utilisateur.
 
-5. Https Confiance des Utilisateurs envers votre Site Web
+5. Https - Confiance des Utilisateurs
 
 Le protocole HTTPS est essentiel pour établir la confiance des utilisateurs envers un site web. En garantissant le chiffrement des données échangées entre l'utilisateur et le site, HTTPS protège la confidentialité des informations sensibles et est donc primordial.
 
@@ -116,6 +116,10 @@ Une atteinte à l'intégrité consiste à soit modifier le contenu d'un mail, so
 
 Il s'agit d'un grand nombre de mails, souvent générés automatiquement, et qui contiennent des pubs ou autres que les utilisateurs ne désirent pas. Il peut avoir un grand impact sur l'espace de stockage et les autres ressources du serveur, et empêcher les utilisateurs d'utiliser efficacement leur boite mail voir les exposer à du pishing.
 
+5. Failles cryptographiques
+
+une faille cryptographique peut rendre les communications SMTP, IMAP4 et ESMTP vulnérables à l'interception, compromettant ainsi la confidentialité des e-mails échangés.
+
 ### **4. L'hôte docker (VPS)**
 
 1. Contrôle d'accès
@@ -125,6 +129,7 @@ Comme le serveur Web, le VPS lui-même peut être exploité par des utilisateurs
 2. Logiciel malveillant
 
 Un logiciel malveillant peut effectuer des actions non désirées par l'utilisateur (vol de données, utilisation dans un botnet, etc). Généralement ces logiciels essayent de se camoufler et peuvent donc être difficiles à repérer. Ils peuvent être introduits soit parce qu'on a installé quelque chose depuis une source non fiable, soit parce qu'une source à priori fiable c'est elle-même fait piratée.
+
 
 ***
 ## Evaluation des risques
