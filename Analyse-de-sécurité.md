@@ -77,6 +77,10 @@ Facteurs de risque : utilisation de protocoles obsolètes ou vulnérables, param
 
 Une attaque par injection sur un serveur web permet d'exploiter des failles de sécurité dans les applications web. Elle implique l'insertion de code malveillant, souvent en langage SQL. Cela peut permettre aux attaquants d'exécuter des commandes malveillantes directement sur la base de données lié a ce server web, compromettant ainsi la sécurité et l'intégrité des données stockées. Voici les facteurs pouvant entraîner cette vulnérabilité : absence de contrôle des données saisies par l'utilisateur.
 
+5. Https Confiance des Utilisateurs envers votre Site Web
+
+Le protocole HTTPS est essentiel pour établir la confiance des utilisateurs envers un site web. En garantissant le chiffrement des données échangées entre l'utilisateur et le site, HTTPS protège la confidentialité des informations sensibles et est donc primordial.
+
 ### **2. Le server DNS**
 
 1. L'ID Spoofing
@@ -153,6 +157,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 | 4 | Déni de service           | Moyenne     | Faible | Faible               | Système de surveillance, blocage des adresses. |
 | 5 | Mauvaise configuration    | Moyenne     | Moyen  | Moyen                | Vérification des configurations, tests. |
 | 6 | SPAM                      | Élevée      | Faible | Moyen                | Filtres. |
+| 7 | Failles cryptographiques                     | Faible      | Fort | Faible                | Utilisation d'encryption TLS moderne. |
  
 ### **4. L'hôte docker (VPS)**
 
