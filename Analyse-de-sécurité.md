@@ -185,7 +185,7 @@ Si on avait des inputs utilisateurs, alors validation des entrées avant de soum
 
 3. Mauvais contrôle d'accès
 
-Vérification des configurations et autorisations pour les conteneur Web PHP et SQL, minimisation des accès à la base de données avec un seul réseau la reliant au conteneur PHP.
+Vérification des configurations et autorisations pour les conteneur Web PHP et SQL, minimisation des accès à la base de données avec un seul réseau la reliant au conteneur PHP.Pourvoir une certaines Isolation de la base de données et appliquer la politique du moindre privilège en créant des utilisateurs avec des privilèges restreints pour l'utilisation de la base de donnée .
 
 4. Failles cryptographiques 
 
