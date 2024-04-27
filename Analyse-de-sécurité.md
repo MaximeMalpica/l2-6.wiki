@@ -3,7 +3,7 @@ Groupe : L2-6
 Membre : 
 * Malpica Arana Maxime (MaximeMalpica)
 * Abraham Louis (louis-ab)
-* Jacobs Alexis 
+* Jacobs Alexis (Ajkll)
 
 Cours : Administration système et réseau 2
 
