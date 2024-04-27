@@ -205,21 +205,26 @@ Intallation d'un pare-feu, voir Web.
 
 2. Cache Poisoning
 
-Mise en place de DNSSEC et vérification de son fonctionnement grâce à des outils en ligne, suivant le TP4.
+Mise en place de DNSSEC et vérification de son fonctionnement grâce à des outils en ligne, suivant le TP4. Si un problème majeur survient , effacer/désactiver le cache DNS le temporairement pour résoudre le problème .
 
 3. ID Spoofing
 
-Authentification par DNSSEC, voir Cache Poisoning.
+Authentification par DNSSEC, voir Cache Poisoning.Si un problème majeur survient, Vérification de l'authentification DNSSEC et autres configurations.
+
+
 
 ### **3. Le server MAIL**
 
 1. Confidentialité
 
 Chiffrement TLS pour les communications entre machines mis en place par la configuration du container. Le chiffrement de bout en bout est à mettre en place par les clients.
+Il faut donc sensibiliser les clients et leurs demander de chiffrer leurs mails si ils sont confidentiels et important.En cas de problème majeur, Vérification du TLS. Éventuellement mise hors ligne en attendant.
+
 
 2. Intégrité des mails
 
 Configuration SPF de DKIM dans le conteneur. Chiffrement de bout en bout et signatures cryptographiques à mettre en place par les clients.
+Si un incident majeur survient, réinstallation du container mail et vérification de sa sécurité.
 
 3. Intégrité du serveur
 
@@ -228,14 +233,17 @@ Vérification des configurations du conteneur mail, mises à jour.
 4. Déni de service
 
 Pour l'instant pas de contre-mesure à par le pare-feu du VPS car risque faible.
+Cependant Si il y a un déni de service majeur, mise hors ligne du container mail en attendant de pouvoir régler le problème.
 
 5. Mauvaise configuration du serveur
 
 Mise en place de SPF dans le DNS, vérification de la configuration.
+Risque toujours présent. Mise hors ligne et correction de la configuration en cas de problème majeurs.
 
 6. SPAM
 
 Activation de SpamAssassin dans la configuration du conteneur.
+À surveiller en permanence , si nécessaire adopter un réglage plus strict des filtres.
 
 7. Failles cryptographiques
 
@@ -247,10 +255,11 @@ Utilisation de certificat suffisamment robuste et correctement configurer pour l
 
 Mises à jour du système Debian, login par clé SSH, pare feu ufw.
 Configuration de Fail2Ban pour la prévention des intrusions au niveau de l'hôte.
+En cas de problème majeur: Reconfiguration des clés SSH, analyse du problème, vérification du pare-feu.
 
 2. Malware
 
-Isolation des services par Docker, on installe des logiciels uniquement par docker hub et les dépots de Debian.
+Isolation des services par Docker, on installe des logiciels uniquement par docker hub et les dépots de Debian. Si Malware détecté, réinstallation du système, à voir avec le fournisseur et professeurs.
 
 ## Prévisions des risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
 
