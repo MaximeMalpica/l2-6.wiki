@@ -205,7 +205,7 @@ Intallation d'un pare-feu, voir Web.
 
 2. Cache Poisoning
 
-Mise en place de DNSSEC et vérification de son fonctionnement grâce à des outils en ligne, [suivant le TP4](https://dnssec-analyzer.verisignlabs.com/). Si un problème majeur survient , effacer/désactiver le cache DNS le temporairement pour résoudre le problème . 
+Mise en place de DNSSEC et vérification de son fonctionnement grâce à des outils en ligne, telle que [DNSSEC Debugger](https://dnssec-analyzer.verisignlabs.com/). Si un problème majeur survient , effacer/désactiver le cache DNS le temporairement pour résoudre le problème . 
 
 3. ID Spoofing
 
