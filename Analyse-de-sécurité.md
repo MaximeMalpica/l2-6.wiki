@@ -189,7 +189,7 @@ Si on avait des inputs utilisateurs, alors validation des entrées avant de soum
 
 3. Mauvais contrôle d'accès
 
-Vérification des configurations et autorisations pour les conteneur Web PHP et SQL, minimisation des accès à la base de données avec un seul réseau la reliant au conteneur PHP.Pourvoir une certaines Isolation de la base de données (comme représenter dans notre schéma réseau) et appliquer la politique du moindre privilège en créant des utilisateurs avec des privilèges restreints pour l'utilisation de la base de donnée .
+Vérification des configurations et autorisations pour les conteneur Web PHP et SQL, minimisation des accès à la base de données avec un seul réseau la reliant au conteneur PHP.Pourvoir une certaines Isolation de la base de données (comme représenter dans notre schéma réseau) et appliquer la politique du moindre privilège, seuls les ports nécessaires (HTTP, HTTPS) devraient être ouverts.
 
 4. Failles cryptographiques 
 
@@ -215,7 +215,9 @@ Mise en place de DNSSEC et vérification de son fonctionnement grâce à des out
 
 Authentification par DNSSEC, voir Cache Poisoning.Si un problème majeur survient, Vérification de l'authentification DNSSEC et autres configurations.
 
-
+4. contrôle d’accès
+ 
+Le conteneur BIND devrait être configuré avec des privilèges minimaux pour la gestion du DNS. Seuls les ports nécessaires pour les communications DNS devraient être ouverts, et les permissions pour accéder aux zones DNS devraient être correctement configurées.
 
 ### **3. Le server MAIL**
 
@@ -252,6 +254,10 @@ Activation de SpamAssassin dans la configuration du conteneur.
 7. Failles cryptographiques
 
 Utilisation de certificat suffisamment robuste et correctement configurer pour les protocole (SMTP),(ESMTP) (IMAP4).
+
+8. contrôle d'accès
+
+Le conteneur Mail doit également suivre la politique du moindre privilège. Seuls les ports nécessaires pour les services SMTP, IMAP et ESMTP devraient être ouverts, et les volumes devraient avoir les autorisations minimales requises.
  
 ### **4. L'hôte docker (VPS)**
 
@@ -264,6 +270,7 @@ En cas de problème majeur: Reconfiguration des clés SSH, analyse du problème,
 2. Malware
 
 Isolation des services par Docker, on installe des logiciels uniquement par docker hub et les dépots de Debian. Si Malware détecté, réinstallation du système, à voir avec le fournisseur et professeurs.
+
 
 ## Prévisions des risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
 
