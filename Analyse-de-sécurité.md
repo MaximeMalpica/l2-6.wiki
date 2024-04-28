@@ -9,7 +9,9 @@ Cours : Administration système et réseau 2
 
 ***
 ## Schéma réseau
-![Schéma de l'administration](https://github.com/Ajkll/Project_transversal/blob/main/image-admin2.png)
+
+![Schéma réseau](https://github.com/MaximeMalpica/l2-6/assets/127987331/d6685120-7657-44c8-a6e6-e0759cffa233)
+
 
 Le schéma réseau représente les connexions et éléments actif sur le VPS.
 Le VPS est protégé par un pare-feu qui doit bloquer les connexions avant même qu'elles n'arrivent sur notre serveur. 
