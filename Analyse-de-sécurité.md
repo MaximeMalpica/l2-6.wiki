@@ -138,7 +138,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 
 | # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
 |---|---------------------------|-------------|--------|----------------------|--------------------|
-| 1 | DOS (Denial Of Service)  | Élevée      | Élevé  | Très Élevé           | Utilisation d'un pare-feu pour filtrer le trafic entrant/configuration de fail2ban |
+| 1 | DOS (Denial Of Service)  | Élevée      | Élevé  | Très Élevé           | Utilisation d'un pare-feu pour filtrer le trafic entrant/configuration d'un système de prévention des intrusions comme fail2ban |
 | 2 | Attaque par injection     | Moyenne     | Très Élevé | Élevé           | Validation stricte des entrées utilisateur. |
 | 3 | Mauvais contrôle d'accès | Moyenne     | Élevé  | Élevé                | Gestion rigoureuse des autorisations. |
 | 4 | Failles cryptographiques | Faible      | Moyen  | Moyen                | Mise à jour régulière des algorithmes de chiffrement. |
