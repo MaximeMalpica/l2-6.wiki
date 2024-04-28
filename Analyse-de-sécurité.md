@@ -11,14 +11,16 @@ Cours : Administration système et réseau 2
 ## Schéma réseau
 ![Schéma de l'administration](https://github.com/Ajkll/Project_transversal/blob/main/image-admin2.png)
 
-Le schéma réseau représente les connexions et éléments actif sur le VPS. Notre VPS possédant l'adresse IP 54.37.13.241 est représenter par le rectangle vert et est accessible via Internet, les serveurs sont gérés par des conteneurs Docker qui tourne sur le vps et sont repris dans le rectangle violet. Le serveur WEB communique avec le PHP via les réseaux dmz et le PHP communique avec la DB via le réseaux db-net. Le VPS est aussi protégé par un pare-feu. Les clients peuvent communiquer directement avec le serveur web , dns et mail. Les serveurs possèdent des ports publiés qui sont précisés dans les rectangles oranges.
+Le schéma réseau représente les connexions et éléments actif sur le VPS.
+Le VPS est protégé par un pare-feu qui doit bloquer les connexions avant même qu'elles n'arrivent sur notre serveur. 
+Notre VPS possédant l'adresse IP 54.37.13.241 est représenter par le rectangle vert et est accessible via Internet en passant au préalable par le par-feu qui laisse passer le trafic à destination des ports publiés de nos container docker représenter par des carrer orange plein à bord noir) et du port d’administration de notre vps , les serveurs sont gérés par des conteneurs Docker qui tourne sur le vps et sont repris dans le rectangle violet (Docker crée par défaut un réseau isolé pour les conteneurs sur un même hôte, ici il port le nom de network net). Le serveur WEB communique avec le PHP via les réseaux dmz et le PHP communique avec la DB via le réseaux db-net. Les clients peuvent communiquer directement avec le serveur web , dns et mail via les ports publiés. Les serveurs possèdent des ports publiés qui sont les même que ceux précisés pour accéder au vps en traversant le par-feu (les ports publiés : 80/443 pour le serveur web , 53/853 pour le serveur DNS , 25/143/465/587/993 pour le serveur mail  .
 
 ***
 ## Identification des biens à protéger
 
 ### **1. Le server Web**
 
-Le server WEB contient plusieurs conteneurs Docker tous crée via un docker compose.
+Le server WEB contient plusieurs conteneurs Docker tous crée via un docker compose et représenter dans notre schéma réseau par un rectangle orange plein .
 
 1. Container NGINX, celui ci possède des ports publiés pour les connexions HTTP et HTTPS (80 et 443 respectivement). Il est connecté a un network 'dmz' pour la communication avec le container PHP. Il possède un volume contenant les certificats TLS et un autre volume contenant les pages HTML des sites web.
 
@@ -30,11 +32,11 @@ Tout ces containers permettent le bon fonctionnement de deux sites web : www.l1-
 
 ### **2. Le server DNS**
 
-Le server DNS est un conteneur BIND. Les ports 53 et 853 sont ouverts afin de permettre la gestion du DNS sur le réseau, le port 53 utilisé pour le DNS standard et le port 853 utilisé pour une version sécurisée.
+Le server DNS est un conteneur BIND. Les ports publiés sont les ports: 53 et 853 ils sont ouverts afin de permettre la gestion du DNS sur le réseau, le port 53 utilisé pour le DNS standard et le port 853 utilisé pour une version sécurisée. Il est également représenter dans notre schéma réseau par un rectangle orange plein.
 
 ### **3. Le server MAIL**
 
-Le serveur mail tourne dans un conteneur Docker aussi créé avec docker compose. Les ports 25 (SMTP), 143 (IMAP4), 465 (ESMTP), 587 (ESMTP) et 993 (IMAP4). Il utilise plusieurs volumes mappés comme ceci :
+Représenter dans notre schéma réseau par un rectangle orange plein; Le serveur mail tourne dans un conteneur Docker aussi créé avec docker compose. Les ports publiés sont les ports:  25 (SMTP), 143 (IMAP4), 465 (ESMTP), 587 (ESMTP) et 993 (IMAP4). Il utilise plusieurs volumes mappés comme ceci :
 
       - ./docker-data/dms/mail-data/:/var/mail/
 
@@ -51,7 +53,7 @@ Le serveur mail tourne dans un conteneur Docker aussi créé avec docker compose
 
 ### **4. L'hôte docker (VPS)**
 
-VPS appartenant à OVH, qui tourne sous Debian en faisant régulièrement des mises à jour.
+VPS appartenant à OVH, qui tourne sous Debian en faisant régulièrement des mises à jour, il est représenter sur notre shéma réseau par un rectangle VERT.
 
 ***
 ## Liste des vulnérabilités et menaces pesant sur ces biens
@@ -60,7 +62,7 @@ VPS appartenant à OVH, qui tourne sous Debian en faisant régulièrement des mi
 
 1. DOS (Denial Of Service)
 
-Le DOS (Denial Of Service) sur un serveur web consiste à submerger le serveur avec un flux massif de demandes, le rendant indisponible pour les utilisateurs légitimes. Ces attaques paralyse le serveur, ce qui entraîne donc une interruption du service. Voici les facteurs pouvant entraîner cette vulnérabilité : absence de pare-feu efficace, serveurs mal configurés, mauvaise gestion des requêtes.
+Le DOS (Denial Of Service) sur un serveur web consiste à submerger le serveur avec un flux massif de demandes, le rendant indisponible pour les utilisateurs légitimes. Ces attaques paralyse le serveur, ce qui entraîne donc une interruption du service. Voici les facteurs pouvant entraîner cette vulnérabilité : absence de pare-feu efficace (un pare-feu efficace dans notre cas devrai comme indiquer dans le schémas réseau bloquer le trafic avant qu'il n'atteigne notre vps), serveurs mal configurés, mauvaise gestion des requêtes.
 
 2. Mauvais contrôle d'accès
 
@@ -177,15 +179,15 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 
 1. DDOS
 
-Installation et configuration d'un pare-feu (ufw) qui laisse passer le trafic des ports dont on a besoin.
-
+Installation et configuration d'un pare-feu (ufw) qui laisse passer le trafic des ports publié présent dans notre schéma réseau (le/les port(s) d'administration est(sont) également autorisé(s) a passer le par-feu)
+  
 2. Attaque par injection
 
 Si on avait des inputs utilisateurs, alors validation des entrées avant de soumettre à la base de données.
 
 3. Mauvais contrôle d'accès
 
-Vérification des configurations et autorisations pour les conteneur Web PHP et SQL, minimisation des accès à la base de données avec un seul réseau la reliant au conteneur PHP.Pourvoir une certaines Isolation de la base de données et appliquer la politique du moindre privilège en créant des utilisateurs avec des privilèges restreints pour l'utilisation de la base de donnée .
+Vérification des configurations et autorisations pour les conteneur Web PHP et SQL, minimisation des accès à la base de données avec un seul réseau la reliant au conteneur PHP.Pourvoir une certaines Isolation de la base de données (comme représenter dans notre schéma réseau) et appliquer la politique du moindre privilège en créant des utilisateurs avec des privilèges restreints pour l'utilisation de la base de donnée .
 
 4. Failles cryptographiques 
 
