@@ -10,12 +10,12 @@ Cours : Administration système et réseau 2
 ***
 ## Schéma réseau
 
-![ADMIN2](https://github.com/MaximeMalpica/l2-6/assets/127987331/36635528-a8d2-4c25-ba20-eae4082497cc)
+![ADMIN2](https://github.com/MaximeMalpica/l2-6/assets/127987331/0fbb53ca-3686-40a3-8fb6-f46d7afa09b4)
 
 
 Le schéma réseau représente les connexions et éléments actif sur le VPS.
 Le VPS est protégé par un pare-feu qui doit bloquer les connexions avant même qu'elles n'arrivent sur notre serveur. 
-Notre VPS possédant l'adresse IP 54.37.13.241 est représenter par le rectangle vert et est accessible via Internet en passant au préalable par le par-feu qui laisse passer le trafic à destination des ports publiés de nos container docker représenter par des carrer orange plein à bord noir) et du port d’administration de notre vps , les serveurs sont gérés par des conteneurs Docker qui tourne sur le vps et sont repris dans le rectangle violet (Docker crée par défaut un réseau isolé pour les conteneurs sur un même hôte, ici il port le nom de network net). Le serveur WEB communique avec le PHP via les réseaux dmz et le PHP communique avec la DB via le réseaux db-net. Les clients peuvent communiquer directement avec le serveur web , dns et mail via les ports publiés. Les serveurs possèdent des ports publiés qui sont les même que ceux précisés pour accéder au vps en traversant le par-feu (les ports publiés : 80/443 pour le serveur web , 53/853 pour le serveur DNS , 25/143/465/587/993 pour le serveur mail  .
+Notre VPS possédant l'adresse IP 54.37.13.241 est représenter par le rectangle vert et est accessible via Internet en passant au préalable par le par-feu qui laisse passer le trafic à destination des ports publiés de nos container docker représenter par des carrer orange plein à bord noir) et du port d’administration de notre vps qui n'est pas indiquer sur le schéma pour des raison de sécurité , les serveurs sont gérés par des conteneurs Docker qui tourne sur le vps et sont repris dans le rectangle violet (Docker crée par défaut un réseau isolé pour les conteneurs sur un même hôte, ici il port le nom de network net). Le serveur WEB communique avec le PHP via les réseaux dmz et le PHP communique avec la DB via le réseaux db-net. Les clients peuvent communiquer directement avec le serveur web , dns et mail via les ports publiés. Les serveurs possèdent des ports publiés qui sont les même que ceux précisés pour accéder au vps en traversant le par-feu (les ports publiés : 80/443 pour le serveur web , 53/853 pour le serveur DNS , 25/143/465/587/993 pour le serveur mail  .
 
 ***
 ## Identification des biens à protéger
