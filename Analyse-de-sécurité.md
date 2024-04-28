@@ -10,7 +10,7 @@ Cours : Administration système et réseau 2
 ***
 ## Schéma réseau
 
-![Schéma réseau](https://github.com/MaximeMalpica/l2-6/assets/127987331/d6685120-7657-44c8-a6e6-e0759cffa233)
+![ADMIN2](https://github.com/MaximeMalpica/l2-6/assets/127987331/36635528-a8d2-4c25-ba20-eae4082497cc)
 
 
 Le schéma réseau représente les connexions et éléments actif sur le VPS.
