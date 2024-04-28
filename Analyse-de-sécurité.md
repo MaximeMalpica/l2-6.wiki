@@ -138,7 +138,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 
 | # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
 |---|---------------------------|-------------|--------|----------------------|--------------------|
-| 1 | DOS (Denial Of Service)  | Élevée      | Élevé  | Très Élevé           | Utilisation d'un pare-feu pour filtrer le trafic entrant/configuration d'un système de prévention des intrusions comme fail2ban |
+| 1 | DOS (Denial Of Service)  | Élevée      | Élevé  | Très Élevé           | Utilisation d'un pare-feu pour filtrer le trafic entrant, configuration d'un système de prévention des intrusions au vps comme fail2ban ( fail2ban n'est pas conçu spécifiquement pour contrer le DOS) |
 | 2 | Attaque par injection     | Moyenne     | Très Élevé | Élevé           | Validation stricte des entrées utilisateur. |
 | 3 | Mauvais contrôle d'accès | Moyenne     | Élevé  | Élevé                | Gestion rigoureuse des autorisations. |
 | 4 | Failles cryptographiques | Faible      | Moyen  | Moyen                | Mise à jour régulière des algorithmes de chiffrement. |
@@ -148,7 +148,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 
 | # | Menace                    | Probabilité | Impact | Estimation du risque | Contre-mesure      |
 |---|---------------------------|-------------|--------|----------------------|--------------------|
-| 1 | Déni de service (DDOS)    | Moyenne     | Élevé  | Élevé                | Utilisation de pare-feu pour filtrer le trafic malveillant. |
+| 1 | Déni de service (DDOS)    | Moyenne     | Élevé  | Élevé                | Utilisation de pare-feu pour filtrer le trafic malveillant, configuration d'un système de prévention des intrusions au vps comme fail2ban ( fail2ban n'est pas conçu spécifiquement pour contrer le DOS) |
 | 2 | Cache Poisoning           | Faible      | Fort   | Moyen                | Mise en place de DNSSEC pour sécuriser les enregistrements DNS. |
 | 3 | L'ID Spoofing              | Faible      | Moyen  | Faible               | Utilisation de DNSSEC pour l'authentification des réponses DNS. |
 
@@ -159,7 +159,7 @@ Un logiciel malveillant peut effectuer des actions non désirées par l'utilisat
 | 1 | Confidentialité           | Moyenne     | Moyen  | Moyen                | Chiffrement TLS, chiffrement de bout en bout. |
 | 2 | Intégrité des mails       | Faible      | Fort   | Moyen                | Chiffrement, signatures cryptographiques. |
 | 3 | Intégrité du serveur      | Moyenne     | Fort   | Élevé                | Vérification des configuration, bonnes pratiques de sécurité. |
-| 4 | Déni de service           | Moyenne     | Faible | Faible               | Système de surveillance, blocage des adresses. |
+| 4 | Déni de service           | Moyenne     | Faible | Faible               | Système de surveillance, blocage des adresses.configuration d'un système de prévention des intrusions au vps comme fail2ban ( fail2ban n'est pas conçu spécifiquement pour contrer le DOS |
 | 5 | Mauvaise configuration    | Moyenne     | Moyen  | Moyen                | Vérification des configurations, tests. |
 | 6 | SPAM                      | Élevée      | Faible | Moyen                | Filtres. |
 | 7 | Failles cryptographiques                     | Faible      | Fort | Faible                | Utilisation d'encryption TLS moderne. |
@@ -282,7 +282,7 @@ Peu probable ; Néanmoins l'hébergeur (OVH) ou des intervenants (contracteur de
 
 5. Défaut physique du matérielle
 
-Peu probable également ; Le matérielles pouvant subir des problèmes telle que des incendie , problèmes réseau , ect ; les impactes peuvent se faire ressentir sur la sécurisation de nos biens ; une solution simple qui peut ne pas toujours suffire est d'assurer la redondance du matérielle (avoir tout en quantités suffisante pour évités les single point of failur/ la surcharge du matérielles ); de manière générale des servers de backup et des procédures strictes et tester doivent être mise en place pour limités l'impacte de telle situation. 
+Peu probable également ; Le matérielles pouvant subir des problèmes telle que des incendie , problèmes réseau , ect ; les impactes peuvent se faire ressentir sur la sécurisation de nos biens ; une solution simple qui peut ne pas toujours suffire est d'assurer la redondance du matérielle (avoir tout en quantités suffisante pour évités les single point of failur/ la surcharge du matérielles ); de manière générale des servers de backup et des procédures strictes et tester doivent être mise en place pour limités l'impacte de telle situation; ovh propose également des option de backup [OVH backup options](https://help.ovhcloud.com/csm/en-ie-vps-using-automated-backups?id=kb_article_view&sysparm_article=KB0047755).
 
 
 ## Evaluation et maintien des contre-mesures
