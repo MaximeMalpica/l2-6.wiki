@@ -282,7 +282,7 @@ Bien que des mesures de sécurité soient mises en place sur l'hôte Docker (VPS
 
 4. Défaut de l'hébergeur et ses intervenants
 
-Peu probable ; Néanmoins l'hébergeur (OVH) ou des intervenants (contracteur de ovh) peuvent être la source de Failles de sécurité, leaks de données, performances réduites, ect ; il peut être envisageable de ne pas héberger tous les biens chez le même fournisseur et éventuellement héberger en local se qui peut l’être pour réduire le risque de potentielle fuites d'informations .   
+Peu probable ; Néanmoins l'hébergeur (OVH) ou des intervenants (contracteur de ovh) peuvent être la source de Failles de sécurité, leaks de données, performances réduites, ect ; il peut être envisageable de ne pas héberger tous les biens chez le même fournisseur et éventuellement héberger en local se qui peut l’être pour réduire les risques potentielles.   
 
 5. Défaut physique du matérielle
 
