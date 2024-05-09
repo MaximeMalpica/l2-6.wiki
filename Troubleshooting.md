@@ -25,7 +25,11 @@ Après un certain temps Outlook affiche que le mail n'a pas pu être envoyé :
 
 # Analyse des symptômes
 
+Le problème ne semble pas venir du DNS, et on a rien changé dans la configuration du serveur qui pourrait créer ce problème.
+
+En fait, le problème ne vient pas du serveur lui-même, mais du fait que l'adresse e-mail écrite en créant le compte n'était pas bonne :
 ![2024-05-10_00h50m24s_Mail - ABRAHAM Louis - Outlook — Mozilla Firefox2](https://github.com/MaximeMalpica/l2-6/assets/147056896/7291ace0-4a48-41da-90c0-c3ff4704aa24)
+louis2@mail.l2-6.ephec-ti.be ne marche pas puisque le serveur mail est le MX de l2-6.ephec-ti.be, pas de mail.l2-6.ephec-ti.be. Il faut donc crée les adresses avec @l2-6.ephec-ti.be
 
 # Résolution du problème
 
