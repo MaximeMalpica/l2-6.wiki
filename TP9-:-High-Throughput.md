@@ -32,19 +32,28 @@ etcc
 
 ## CDN
 ### Observations
-Le CDN s'effectue via la solution gratuit 'gcore', cela va nous permettre d'avoir une meilleur diffusion de notre contenu sur Internet via un réseau de servers.
-La configuration d'un CDN via 'gcore' ce fait qu’une fois par groupe voici, voici les étapes de cell-ci :
-screen1
-screen2
-screen3
+Le CDN (Content Delivery Network) est un réseau de serveurs distribués géographiquement. Il met en cache les différente ressources de notre serveur comme les pages HTML, les fichiers JavaScript, les feuilles de style, les images et les vidéos.
 
-Il faut aussi modifier 2 fichier, le fichier de zone `l2-6.zone`, c'est notre fichier de zone personnel. Ainsi que le fichier `index.html`
+Avantages : 
+* Le contenu est livré plus rapidement, réduisant ainsi la latence
+* Améliore l'expérience de l'utilisateur
+* Accélere la diffusion de contenu sur Internet
+
+La mise en place d'un CDN via la solution gratuite 'gcore' permet donc d'optimiser la diffusion de notre contenu sans avoir besoin de gérer la zone DNS, ce qui simplifie le processus.
 
 ### Analyses
-Une fois la création du CDN et la modification des fichiers `l2-6.zone` et `index.html`, nous pouvons vérifier la bonne configuration de ceux-ci via etc...
+La configuration du CDN via 'gcore' s'effectue une seule fois par groupe et nécessite la création d'un compte et le suivi d'une procédure spécifique. 
+
+Cette configuration implique la modification de deux fichiers : le fichier de zone personnel `l2-6.zone` et le fichier `index.html`. 
+
+Une fois la configuration terminée, il est important de vérifier que les fichiers ont été correctement modifiés et que le CDN fonctionne comme prévu. 
+
+Des outils de mesure peuvent être utilisés pour évaluer l'impact de l'utilisation du CDN sur les performances du site web.
+
+Nous vérifions cela avec etc...
 
 ### Conclusions
-etccc
+
 
 ## Database
 ### Observations
