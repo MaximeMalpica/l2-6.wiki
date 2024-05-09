@@ -52,10 +52,10 @@ La mise en place d'une solution de réplication de bases de données peut consid
 
 ### Analyses
 On peut utiliser des systèmes de réplication de bases de données tels que la réplication maître-esclave. Les requêtes de lecture peuvent être dirigées vers des serveurs esclaves, allégeant ainsi la charge sur le serveur maître principal. Cela permet de répondre aux requêtes de lecture ultérieures plus rapidement sans surcharger le serveur principal. De plus, les requêtes d'écriture peuvent être dirigées vers le serveur maître principal, garantissant la cohérence des données tout en répartissant efficacement la charge entre les différents serveurs.
-![image](https://github.com/MaximeMalpica/l2-6/assets/147186523/b483818d-3f43-487f-851a-8a2729fcb449||200)
+![image](https://github.com/MaximeMalpica/l2-6/assets/147186523/b483818d-3f43-487f-851a-8a2729fcb449)
 
 ### Conclusions
-etccc
+En conclusion, l'utilisation de la réplication de bases de données peut améliorer les performances de l'application en réduisant la charge sur le serveur principal et en accélérant les temps de réponse pour les requêtes de lecture. De plus, en dirigeant les requêtes d'écriture vers le serveur maître principal, la cohérence des données est préservée tout en répartissant efficacement la charge sur les serveurs esclaves. 
 
 ***
 
