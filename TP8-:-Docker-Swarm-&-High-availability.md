@@ -49,9 +49,10 @@ Les services Docker Swarm permettent de regrouper un ou plusieurs conteneurs ide
 En réalisant c'est étapes nous aurons mise en place un environnement de clustering pour nos applications Docker, effectuer la gestion des noeuds en creant un quorum constituer de 3 manager pour assurer la haute disponibilité des services du cluster.
 
 ### conclusions
-    La mise en place d'un Swarm avec Docker offre une solution robuste pour la gestion des applications distribuées, en permettant la répartition efficace des charges de travail sur plusieurs nœuds.
-    La gestion fine des nœuds et des services permet une adaptation flexible aux besoins spécifiques de l'infrastructure et des applications déployées.
-    En apprenant à utiliser les commandes docker swarm, docker node, et docker service, nous acquérons une compréhension approfondie de la configuration et de la gestion d'un environnement Docker Swarm.
+
+La mise en place d'un Swarm avec Docker offre une solution robuste pour la gestion des applications distribuées, en permettant la répartition efficace des charges de travail sur plusieurs nœuds.
+La gestion fine des nœuds et des services permet une adaptation flexible aux besoins spécifiques de l'infrastructure et des applications déployées.
+En apprenant à utiliser les commandes docker swarm, docker node, et docker service, nous acquérons une compréhension approfondie de la configuration et de la gestion d'un environnement Docker Swarm.
 
 ## 3. DNS Round robin 
 ### observations
