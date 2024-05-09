@@ -1,10 +1,10 @@
-Groupe l2-6
+## Groupe l2-6
 
 # INTRODUCTION 
-Cette page est consacré au TP8 : Docker Swarm & High availability; Nous reprenons ici les observations , analyses et conclusions relative a ce TP avec les objectifs afficher :
-    -Pouvoir déployer une image Docker sur dockerHub
-    -Savoir initialiser un Docker Swarm
-    -Exécuter et mettre à jour un service (ex : votre serveur web) sur votre cluster
+Cette page est consacrée au TP8 : Docker Swarm & High availability. Nous reprenons ici les observations, analyses et conclusions relatives à ce TP avec les objectifs affichés :
+- Pouvoir déployer une image Docker sur DockerHub
+- Savoir initialiser un Docker Swarm
+- Exécuter et mettre à jour un service (ex : votre serveur web) sur votre cluster
 
 
 ***
