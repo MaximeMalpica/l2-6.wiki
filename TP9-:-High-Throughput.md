@@ -32,10 +32,16 @@ etcc
 
 ## CDN
 ### observations
-etcc
+Le CDN s'effectue via la solution gratuit 'gcore', cela va nous permettre d'avoir une meilleur diffusion de notre contenu sur Internet via un réseau de servers.
+La configuration d'un CDN via 'gcore' ce fait qu’une fois par groupe voici, voici les étapes de cell-ci :
+screen1
+screen2
+screen3
+
+Il faut aussi modifier 2 fichier, le fichier de zone `l2-6.zone`, c'est notre fichier de zone personnel. Ainsi que le fichier `index.html`
 
 ### analyses
-etcc
+Une fois la création du CDN et la modification des fichiers `l2-6.zone` et `index.html`, nous pouvons vérifier la bonne configuration de ceux-ci via etc...
 
 ### conclusions
 etccc
