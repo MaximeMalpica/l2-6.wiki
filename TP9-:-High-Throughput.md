@@ -4,7 +4,7 @@ Voici la page consacré au TP9 : High Throughput on Woodytoys. Elle contient les
 ***
 
 ## Docker stack
-### observations
+### Observations
 Cette partie consiste à mettre en commun les ressources (containers) via un docker stack. L'utilisation d'un docker stack nécessite un swarm que nous avons réalisés lors du TP08. 
 ![image](https://github.com/MaximeMalpica/l2-6/assets/147186523/a38bc20d-a237-44e7-8956-ddc92903988e)
 Concernant l'objectif du docker stack de ce TP09, il est demandé de deployer woodytoys sur Swarm, les services woodytoys demandé sont disponible [ici](https://github.com/xavier-dubruille/woodytoys).
@@ -14,24 +14,24 @@ Cette étape est donc nécessaire pour déployé correctement les ressources fou
 
 Après la modification de ces fichiers, le lancement des services via notre docker swarm ce fait en ligne commande.
 
-### analyses
+### Analyses
 etc...
 
-### conclusions
+### Conclusions
 etcccc
 
 ## Mise en place d’une cache
-### observations
+### Observations
 etccc
 
-### analyses
+### Analyses
 etccc
 
-### conclusions
+### Conclusions
 etcc
 
 ## CDN
-### observations
+### Observations
 Le CDN s'effectue via la solution gratuit 'gcore', cela va nous permettre d'avoir une meilleur diffusion de notre contenu sur Internet via un réseau de servers.
 La configuration d'un CDN via 'gcore' ce fait qu’une fois par groupe voici, voici les étapes de cell-ci :
 screen1
@@ -40,20 +40,20 @@ screen3
 
 Il faut aussi modifier 2 fichier, le fichier de zone `l2-6.zone`, c'est notre fichier de zone personnel. Ainsi que le fichier `index.html`
 
-### analyses
+### Analyses
 Une fois la création du CDN et la modification des fichiers `l2-6.zone` et `index.html`, nous pouvons vérifier la bonne configuration de ceux-ci via etc...
 
-### conclusions
+### Conclusions
 etccc
 
 ## Database
-### observations
+### Observations
 etcc
 
-### analyses
+### Analyses
 etcc
 
-### conclusions
+### Conclusions
 etccc
 
 ***
