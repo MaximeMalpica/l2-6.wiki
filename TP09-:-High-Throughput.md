@@ -74,6 +74,18 @@ Les requêtes de lecture peuvent être dirigées vers des serveurs esclaves, all
 ### Conclusions
 En conclusion, l'utilisation de la réplication de bases de données peut améliorer les performances de l'application en réduisant la charge sur le serveur principal et en accélérant les temps de réponse pour les requêtes de lecture. De plus, en dirigeant les requêtes d'écriture vers le serveur maître principal, la cohérence des données est préservée tout en répartissant efficacement la charge sur les serveurs esclaves. 
 
+les avantages principaux sont :
+* Amélioration des performances
+* Réduction de la latence
+* Moins de ressources nécessaires
+
+les inconvéniants principaux sont :
+* Problèmes de cohérence
+* Gestion de la taille de la cache
+* Expiration des données
+
+Un point important a souligné est qu'il est donc nécessaire d'avoir une bonne compréhension du comportement de la base de données
+
 ***
 
 # CONCLUSION
