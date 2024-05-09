@@ -31,13 +31,27 @@ Concernant l'aspect sécurité , La commande docker login utilise un processus s
 ## 2. Mise en place de votre Swarm 
 ### observations
 
-Il nous est demander de 
+Il nous est demander d'initialiser un Swarm sur un de nos vps pour finalement joindre les autre vps dans ce swarm docker , La gestion des nœuds dans un Swarm est divisée entre les nœuds "manager" et "worker", chaque vps dans notre cas sera un nœud manager. Seuls les nœuds "manager" ont le privilège de configurer des paramètres liés au Swarm, dans environnement docker de fait dans un cluster Swarm, il est possible d'avoir plusieurs managers pour des raisons de tolérance aux pannes et de haute disponibilité. Les autres nœuds manager agissent comme des redondances pour assurer la continuité du service en cas de défaillance du nœud manager principal, nous assureront donc que nos 3 vps soit managers pour concretement avoir un quorum de deux nœuds. Cela signifie qu'au moins deux nœuds managers doivent être disponibles et actifs pour maintenir le quorum et prendre des décisions. Dans un cluster de trois nœuds, même si un nœud manager échoue, le quorum est toujours maintenu, permettant au cluster de continuer à fonctionner normalement; le cluster est dans notre cas les 3 noeuds que sont no vps; pour résumer notre manager principal (concretement le vps qui a fait la commande 'docker init') va former un quorum fiable en effectuant une promotion de worker vers manager des deux autre vps qui on join swarm .
+
+Les services Docker Swarm permettent de regrouper un ou plusieurs conteneurs identiques, appelés tâches, et de les répartir sur les différents nœuds du cluster, il nous est demander de lancer un service de test dans notre swarm et d'observer ces différentes caractéristiques. 
+
 
 ### analyses
-etccc
+
+1. Nous démarrons donc notre swarm sur un de nos 3 vps avec la commande `docker swarm init`, ce vps sera manager principal par default, ce vps auras donc la responsabilité dans un premier temps de constituer le quorum car dans notre cas la commande `docker swarm join --token xxx ` fournit un token qui nous feras joindre le swarm du manager principale en temp que worker .
+
+2. Nous copions la commande fournit `docker swarm join --token xxx` sur les 2 autres vps qui rejoindrons comme worker.
+
+3. Le manager principal vérifie avec la commande `docker node ls` la precense de des autre noeuds du cluster , afin de les promouvoirs pour former notre quorum avec la commande `docker promote HOSTNAME`.
+
+![adminnnnnnnnnnnnnnnnnnnnnnnnnnn](https://github.com/MaximeMalpica/l2-6/assets/127987331/a1978d80-b4c8-466f-b739-ff0d171e8cdd)
+
+En réalisant c'est étapes nous aurons mise en place un environnement de clustering pour nos applications Docker, effectuer la gestion des noeuds en creant un quorum constituer de 3 manager pour assurer la haute disponibilité des services du cluster.
 
 ### conclusions
-etcc
+    La mise en place d'un Swarm avec Docker offre une solution robuste pour la gestion des applications distribuées, en permettant la répartition efficace des charges de travail sur plusieurs nœuds.
+    La gestion fine des nœuds et des services permet une adaptation flexible aux besoins spécifiques de l'infrastructure et des applications déployées.
+    En apprenant à utiliser les commandes docker swarm, docker node, et docker service, nous acquérons une compréhension approfondie de la configuration et de la gestion d'un environnement Docker Swarm.
 
 ## 3. DNS Round robin 
 ### observations
