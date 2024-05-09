@@ -35,6 +35,12 @@ louis2@mail.l2-6.ephec-ti.be ne marche pas puisque le serveur mail est le MX de 
 
 # Résolution du problème
 
+Créer un nouveau compte sur le serveur mail avec la bonne adresse
+
 # vérification
+
+Cette fois-ci on peut recevoir des mails sur le serveur :
+
+![2024-05-10_00h52m20s_test1 - Mozilla Thunderbird](https://github.com/MaximeMalpica/l2-6/assets/147056896/13e3af59-47bc-4d56-8958-0e2be7c03bce)
 ![2024-05-10_00h51m47s_Mail - ABRAHAM Louis - Outlook — Mozilla Firefox](https://github.com/MaximeMalpica/l2-6/assets/147056896/e8f24b28-04f4-40ae-a18c-4f0b99c2aaa6)
 
