@@ -1,9 +1,9 @@
-# INTRO 
-Voici etc...
+# INTRODUCTION 
+Cette page est consacré au TP8 : Docker Swarm & High availability; Nous reprenons ici les observations , analyses et conclusions relative a ce TP .
 
 ***
 
-## PARTIE 1
+## 1. Publier une image Docker sur dockerHub
 ### observations
 etccc
 
@@ -13,7 +13,7 @@ etcccc
 ### conclusions
 etcccc
 
-## PARTIE 2
+## 2. Mise en place de votre Swarm 
 ### observations
 etccc
 
@@ -23,14 +23,16 @@ etccc
 ### conclusions
 etcc
 
-## PARTIE 3
+## 3. DNS Round robin 
 ### observations
 etcc
 
 ### analyses
 etcc
 
-### conclusions
+## 4. Pour aller plus loin:
+ 
+## Conclusions finale
 etccc
 
 ***
