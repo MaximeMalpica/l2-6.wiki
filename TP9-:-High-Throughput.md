@@ -11,80 +11,10 @@ Concernant l'objectif du docker stack de ce TP09, il est demandé de deployer wo
 
 Une modification de certains fichier comme le `docker-compose.yml` mais aussi de `build_push.sh` est donc nécessaire pour déployé correctement les ressources fournis sur notre swarm.
 
-
-```
-version: "3.9"
-
-services:
-  db:
-    build: ./database
-    cap_add:
-      - SYS_NICE
-    restart: always
-    environment:
-      - MYSQL_DATABASE=woody
-      - MYSQL_ROOT_PASSWORD=pass
-    ports:
-      - '3306:3306'
-
-  api:
-    build: ./api
-    restart: always
-    links:
-      - "db"
-
-  front:
-    build: ./front
-
-  reverse:
-    build: ./reverse-proxy
-    ports:
-      - "80:8080"
-    depends_on:
-      - front
-      - api
-```
-
-```
-#/bin/bash
-
-set -e
-
-default_version="3"
-version=${1:-"$default_version"}
-
-
-docker build -t xdubruille/woody_api:"$version" api 
-docker tag xdubruille/woody_api:"$version" xdubruille/woody_api:latest
-
-docker build -t xdubruille/woody_rp:"$version" reverse-proxy
-docker tag xdubruille/woody_rp:"$version" xdubruille/woody_rp:latest
-
-docker build -t xdubruille/woody_database:"$version" database
-docker tag xdubruille/woody_database:"$version" xdubruille/woody_database:latest
-
-docker build -t xdubruille/woody_front:"$version" front
-docker tag xdubruille/woody_front:"$version" xdubruille/woody_front:latest
-
-
-# avec le "set -e" du début, je suis assuré que rien ne sera pushé si un seul build ne c'est pas bien passé
-
-docker push xdubruille/woody_api:"$version"
-docker push xdubruille/woody_api:latest
-
-docker push xdubruille/woody_rp:"$version"
-docker push xdubruille/woody_rp:latest
-
-docker push xdubruille/woody_front:"$version"
-docker push xdubruille/woody_front:latest
-
-docker push xdubruille/woody_database:"$version"
-docker push xdubruille/woody_database:latest
-```
-
+Après la modification de ces fichiers, le lancement des services via notre docker swarm ce fait en ligne commande.
 
 ### analyses
-etcccc
+
 
 ### conclusions
 etcccc
