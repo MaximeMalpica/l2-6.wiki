@@ -10,7 +10,7 @@ Cette partie consiste à mettre en commun les ressources (containers) via un doc
 Concernant l'objectif du docker stack de ce TP09, il est demandé de deployer woodytoys sur Swarm, les services woodytoys demandé sont disponible [ici](https://github.com/xavier-dubruille/woodytoys).
 Une modification de certains fichier comme le docker-compose.yml mais aussi de build_push.sh est donc nécessaire pour déployé les ressources fournis sur notre swarm.
 `
-version: "3.9"
+version: 3.9
 
 
 `
