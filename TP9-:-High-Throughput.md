@@ -44,6 +44,8 @@ La mise en place d'un CDN via la solution gratuite 'gcore' permet donc d'optimis
 ### Analyses
 La configuration du CDN via 'gcore' s'effectue une seule fois par groupe et nécessite la création d'un compte et le suivi d'une procédure spécifique. 
 
+screen ici
+
 Cette configuration implique la modification de deux fichiers : le fichier de zone personnel `l2-6.zone` et le fichier `index.html`. 
 
 Une fois la configuration terminée, il est important de vérifier que les fichiers ont été correctement modifiés et que le CDN fonctionne comme prévu. 
