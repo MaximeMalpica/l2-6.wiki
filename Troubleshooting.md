@@ -12,6 +12,10 @@ On ne peux pas recevoir de mail sur le serveur
 
 # Analyse des symptômes
 
+![2024-05-10_00h50m24s_Mail - ABRAHAM Louis - Outlook — Mozilla Firefox2](https://github.com/MaximeMalpica/l2-6/assets/147056896/7291ace0-4a48-41da-90c0-c3ff4704aa24)
+
 # Résolution du problème
 
 # vérification
+![2024-05-10_00h51m47s_Mail - ABRAHAM Louis - Outlook — Mozilla Firefox](https://github.com/MaximeMalpica/l2-6/assets/147056896/e8f24b28-04f4-40ae-a18c-4f0b99c2aaa6)
+
