@@ -3,7 +3,7 @@ Voici etc...
 
 ***
 
-## PARTIE 1
+## Docker stack
 ### observations
 etccc
 
@@ -13,7 +13,7 @@ etcccc
 ### conclusions
 etcccc
 
-## PARTIE 2
+## Mise en place d’une cache
 ### observations
 etccc
 
@@ -23,7 +23,17 @@ etccc
 ### conclusions
 etcc
 
-## PARTIE 3
+## CDN
+### observations
+etcc
+
+### analyses
+etcc
+
+### conclusions
+etccc
+
+## Database
 ### observations
 etcc
 
