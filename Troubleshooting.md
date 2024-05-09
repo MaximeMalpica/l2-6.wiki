@@ -10,6 +10,7 @@ Les mails passent bien dans l'autre sens :
 On test note DNS avec dig :
 
 ![2024-05-10_01h18m09s_~ : bash — Konsole](https://github.com/MaximeMalpica/l2-6/assets/147056896/07850213-9995-45cf-a6a8-cb1900d7fd94)
+
 Le serveur renvoie bien mail.l2-6.ephec-ti.be. avec son IP.
 
 On regarde les logs du container du serveur mail :
