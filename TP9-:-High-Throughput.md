@@ -53,7 +53,9 @@ Des outils de mesure peuvent être utilisés pour évaluer l'impact de l'utilisa
 Nous vérifions cela avec etc...
 
 ### Conclusions
+La mise en place d'un CDN via 'gcore' améliore la vitesse de diffusion du contenu de notre site web en le distribuant via un réseau de serveurs. 
 
+En utilisant cette solution, on évite la gestion complexe de la zone DNS et on peut. On remarque qu'il est essentiel de suivre attentivement les étapes de configuration notamment au niveau de "gcore".
 
 ## Database
 ### Observations
