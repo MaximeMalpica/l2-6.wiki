@@ -18,6 +18,8 @@ Après la modification de ces fichiers, le lancement des services via notre dock
 
 ![a](https://github.com/MaximeMalpica/l2-6/assets/147056896/3554243f-bd85-4f05-8e39-19760dbc040c)
 
+Les services qui gèrent le site woodytoys sont effectivement répliqués ou prêts à être répliqués sur les trois VPS.
+
 ### Conclusions
 etcccc
 
