@@ -84,7 +84,7 @@ les inconvéniants principaux sont :
 * Gestion de la taille de la cache
 * Expiration des données
 
-Un point important a souligné est qu'il est donc nécessaire d'avoir une bonne compréhension du comportement de la base de données
+Un point important a souligné est qu'il est donc nécessaire d'avoir une bonne compréhension du comportement de la base de données.
 
 ***
 
