@@ -30,10 +30,22 @@ Répartir le stack sur plusieurs VPS avec un docker swarm à deux grands avantag
 
 ## Mise en place d’une cache
 ### Observations
-etccc
+Le but de cette étape est d'accélérer le site woodytoys avec la mise en place d'un cache pour les réponses de la base de données. Si une donnée avait été renvoyée récemment par la base de donnée et qu'on la demande à nouveau, le cache l'aura stockée et pourra l'envoyer à la lace de la base de donnée.
 
 ### Analyses
-etccc
+On utilise Redis.
+
+Dans le fichier main.py on crée une fonction pour se connecter à la base de donnée
+![b](https://github.com/MaximeMalpica/l2-6/assets/147056896/aa6df9f1-2624-4f60-9bcc-f40e8c8c4db8)
+
+Et on adapte les fonctions get_heavy() et get_last_product() pour qu'elles utilisent le cache
+![c](https://github.com/MaximeMalpica/l2-6/assets/147056896/72d7abbc-554a-4d0f-8d08-98bd27428f20)
+![d](https://github.com/MaximeMalpica/l2-6/assets/147056896/7713bb1e-bc34-4131-9b0f-cf917abb380a)
+Si la donnée n'est pas dans le cache on utilise la base de donnée et on ajoute le résultat dans le cache.
+
+Ensuite on ajoute un servis Redis au docker-compose.yml, et on le relance.
+
+![e](https://github.com/MaximeMalpica/l2-6/assets/147056896/d47a540f-0772-4749-8db6-e24af06ed316)
 
 ### Conclusions
 etcc
