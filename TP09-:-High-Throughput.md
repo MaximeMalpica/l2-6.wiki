@@ -48,7 +48,8 @@ Ensuite on ajoute un servis Redis au docker-compose.yml, et on le relance.
 ![e](https://github.com/MaximeMalpica/l2-6/assets/147056896/d47a540f-0772-4749-8db6-e24af06ed316)
 
 ### Conclusions
-etcc
+
+Le cache ajoute de la complexité à l'infrastructure, mais peut accélérer beaucoup la récupération de données pour le site.
 
 ## CDN
 ### Observations
