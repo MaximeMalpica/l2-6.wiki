@@ -21,7 +21,12 @@ Après la modification de ces fichiers, le lancement des services via notre dock
 Les services qui gèrent le site woodytoys sont effectivement répliqués ou prêts à être répliqués sur les trois VPS.
 
 ### Conclusions
-etcccc
+
+Répartir le stack sur plusieurs VPS avec un docker swarm à deux grands avantages :
+
+* Le site peut gérer une charge plus importante car la charge est répartie sur plusieurs machines.
+
+* Le site est plus robuste car il y a plus de redondance et il peut continuer à tourner si une des machines rencontre un problème ; les autres prendront le relais.
 
 ## Mise en place d’une cache
 ### Observations
