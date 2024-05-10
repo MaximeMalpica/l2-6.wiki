@@ -48,11 +48,17 @@ Les services Docker Swarm permettent de regrouper un ou plusieurs conteneurs ide
 
 2. Nous copions la commande fournit `docker swarm join --token xxx` sur les 2 autres vps qui rejoindrons comme worker.
 
-3. Le manager principal vérifie avec la commande `docker node ls` la precense de des autre noeuds du cluster , afin de les promouvoirs pour former notre quorum avec la commande `docker promote HOSTNAME`.
+3. Le manager principal peut vérifie avec la commande `docker node ls` la precense de des autre noeuds du cluster , afin de les promouvoirs en manager (si il le veut, il peut egalement demote un manager en worker) pour former notre quorum avec la commande `docker promote HOSTNAME`.
 
 ![adminnnnnnnnnnnnnnnnnnnnnnnnnnn](https://github.com/MaximeMalpica/l2-6/assets/127987331/a1978d80-b4c8-466f-b739-ff0d171e8cdd)
 
 En réalisant c'est étapes nous aurons mise en place un environnement de clustering pour nos applications Docker, effectuer la gestion des noeuds en creant un quorum constituer de 3 manager pour assurer la haute disponibilité des services du cluster.
+
+Pour démarrer un service Docker qui va être exécuté dans notre cluster Swarm, nous pouvons utiliser la commande `docker service create --name web -p 8080:80 --replicas 2 votre_user/votre_image:version`; cette commande va specifier à docker que l'ont souhait creer un nouveaux service , L'option --replicas spécifie combien de copies du service doivent être exécutées simultanément. Pour assurer la haute disponibilité et la scalabilité des services dans un cluster Swarm. Avec deux répliques dans cet exemple, chaque réplique du service sera déployée sur un nœud distinct du cluster; Si l'une des répliques échoue, Docker Swarm peut redéployer automatiquement une nouvelle réplique pour maintenir le nombre spécifié de répliques (2 dans notre cas) en cours d'exécution.
+une fois démarrer il est possible d'inspecter nos service en cours ;
+
+![zeazeaz](https://github.com/MaximeMalpica/l2-6/assets/127987331/14235bfe-4412-418d-8df7-02b86509a866)
+
 
 ### conclusions
 
