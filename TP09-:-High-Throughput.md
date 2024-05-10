@@ -15,7 +15,8 @@ Cette étape est donc nécessaire pour déployé correctement les ressources fou
 Après la modification de ces fichiers, le lancement des services via notre docker swarm ce fait en ligne commande.
 
 ### Analyses
-etc...
+
+![a](https://github.com/MaximeMalpica/l2-6/assets/147056896/3554243f-bd85-4f05-8e39-19760dbc040c)
 
 ### Conclusions
 etcccc
