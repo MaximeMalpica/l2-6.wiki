@@ -1,5 +1,5 @@
 # INTRODUCTION
-Voici la page consacré au TP9 : High Throughput on Woodytoys. Elle contient les différentes observations et réflexions sur ce que nous avons mis en place afin de réaliser ce tp au mieux.
+Voici la page consacré au TP9 : High Throughput on Woodytoys. Elle contient les différentes observations et réflexions sur ce que nous avons mis en place afin de réaliser ce TP09 au mieux. L'objectif de ce TP09 est dans un premier temps de partager des ressources via un docker stack. Ensuite de mettre en place une cache. Par la suite de configurer un CDN. Et pour finir d'expliquer une solutions possible de database.
 
 ***
 
@@ -30,7 +30,7 @@ Répartir le stack sur plusieurs VPS avec un docker swarm à deux grands avantag
 
 ## Mise en place d’une cache
 ### Observations
-Le but de cette étape est d'accélérer le site woodytoys avec la mise en place d'un cache pour les réponses de la base de données. Si une donnée avait été renvoyée récemment par la base de donnée et qu'on la demande à nouveau, le cache l'aura stockée et pourra l'envoyer à la lace de la base de donnée.
+Le but de cette étape est d'accélérer le site woodytoys avec la mise en place d'un cache pour les réponses de la base de données. Si une donnée avait été renvoyée récemment par la base de donnée et qu'on la demande à nouveau, le cache l'aura stockée et pourra l'envoyer à la place de la base de donnée.
 
 ### Analyses
 On utilise Redis.
