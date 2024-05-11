@@ -13,6 +13,11 @@ On test note DNS avec dig :
 
 Le serveur renvoie bien mail.l2-6.ephec-ti.be. avec son IP.
 
+on regard wireshark, outlook ne trouve pas notre serveur :
+
+![FZEFZEFZE](https://github.com/MaximeMalpica/l2-6/assets/127987331/dd1a5c78-5a26-444f-b1ab-dea05f01ba00)
+
+
 On regarde les logs du container du serveur mail :
 ![2024-04-15_14h17m39s_(he202259) 54 37 13 241:49152 — Konsole](https://github.com/MaximeMalpica/l2-6/assets/147056896/b48a69f8-454f-451e-9746-6d5bffcd3116)
 
