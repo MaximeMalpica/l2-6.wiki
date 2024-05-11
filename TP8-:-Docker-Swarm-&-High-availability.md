@@ -9,7 +9,7 @@ Cette page est consacrée au TP8 : Docker Swarm & High availability. Nous repren
 
 ***
 
-## 1. Publier une image Docker sur dockerHub
+## Publier une image Docker sur dockerHub
 ### Observations
 
 DockerHub est un dépôt distant pour les images Docker. Dans ce TP nous utilisons ce dépôt pour héberger une image docker que nous devons d'abord construire localement et une fois notre image construite, nous l'envoyons simplement vers dockerhub en utilisant la commande `docker push`; Cette étape rend notre image accessible à tout moment et depuis n'importe où, tant que les serveurs DockerHub sont accessibles.  
@@ -34,7 +34,7 @@ En plus de rendre les images accessibles à notre équipe , DockerHub offre éga
 
 Concernant l'aspect sécurité , La commande docker login utilise un processus sécurisé basé sur le protocole TLS pour établir une connexion sécurisée entre notre machine locale et les serveurs DockerHub, il nous importe cependant de faire attention et de suivre les bonne pratiques pour notamment la création d'images et la gestion de notre mots de passe , ect .
 
-## 2. Mise en place de votre Swarm 
+## Mise en place de votre Swarm 
 ### Observations
 
 Il nous est demandé d'initialiser un Swarm sur l'un de nos VPS pour ensuite joindre les autres VPS à ce Swarm Docker. La gestion des nœuds dans un Swarm est divisée entre les nœuds "manager" et "worker". Chaque VPS dans notre cas sera un nœud manager. Seuls les nœuds "manager" ont le privilège de configurer des paramètres liés au Swarm. Dans un environnement Docker Swarm, il est possible d'avoir plusieurs managers pour des raisons de tolérance aux pannes et de haute disponibilité. Les autres nœuds managers agissent comme des redondances pour assurer la continuité du service en cas de défaillance du nœud manager principal. Nous assurerons donc que nos 3 VPS soient managers pour concrètement avoir un quorum de deux nœuds. Cela signifie qu'au moins deux nœuds managers doivent être disponibles et actifs pour maintenir le quorum et prendre des décisions. Dans notre cas, le cluster est constitué des 3 nœuds, c'est-à-dire nos VPS. Pour résumer, le VPS qui a initié le Swarm avec la commande "docker swarm init" formera un quorum fiable en effectuant la promotion de workers vers managers des deux autres VPS qui ont rejoint le Swarm.
@@ -73,7 +73,7 @@ La mise en place d'un Swarm avec Docker offre une solution robuste pour la gesti
 La gestion fine des nœuds et des services permet une adaptation flexible aux besoins spécifiques de l'infrastructure et des applications déployées.
 En apprenant à utiliser les commandes docker swarm, docker node, et docker service, nous acquérons une compréhension approfondie de la configuration et de la gestion d'un environnement Docker Swarm.
 
-## 3. DNS Round robin 
+## DNS Round robin 
 ### Observations
 
 Il nous est demander de mettre en place un DNS Round Robin pour gérer la résilience de notre environnement Docker Swarm cela permettra de répartir les charges entre plusieurs nœuds et d'éviter les points de défaillance uniques. Concrètement nous aurons plusieurs adresses IP associées à un seul nom de domaine, ce qui permet aux clients d'accéder à notre service en utilisant n'importe laquelle de ces adresses IP.
@@ -100,7 +100,7 @@ Apres nous etre assurer que les enregistrements se sont correctement propagés �
 Le DNS Round Robin est une option simple mais viable mais dans notre cas pour améliorer la résilience de notre environnement Docker Swarm, mais il connait des limites .
 Combiné avec d'autres mécanismes de gestion des charges et de la santé des nœuds, il peut contribuer à fournir un service fiable et disponible même en cas de défaillance d'un ou plusieurs nœuds du cluster à condition que notre dns soit lui même fiable. 
 
-## 4. Pour aller plus loin:
+## Pour aller plus loin:
 
 L'option --opt encrypted  permet de sécuriser les échanges entre les nœuds d'un cluster Docker Swarm en chiffrant le trafic réseau. Dans notre environnement "woodytoys" les nœuds sont accessibles au public il est donc de grandes importance. Cette option utilise le chiffrement TLS pour sécuriser les communications entre les nœuds. Exemple de commande: `docker swarm init --opt encrypte`
 
