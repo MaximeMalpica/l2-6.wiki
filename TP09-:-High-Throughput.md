@@ -41,6 +41,7 @@ Dans le fichier main.py on crée une fonction pour se connecter à la base de do
 Et on adapte les fonctions get_heavy() et get_last_product() pour qu'elles utilisent le cache
 ![c](https://github.com/MaximeMalpica/l2-6/assets/147056896/72d7abbc-554a-4d0f-8d08-98bd27428f20)
 ![d](https://github.com/MaximeMalpica/l2-6/assets/147056896/7713bb1e-bc34-4131-9b0f-cf917abb380a)
+
 Si la donnée n'est pas dans le cache on utilise la base de donnée et on ajoute le résultat dans le cache.
 
 Ensuite on ajoute un servis Redis au docker-compose.yml, et on le relance.
