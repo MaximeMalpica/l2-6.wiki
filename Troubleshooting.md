@@ -9,11 +9,9 @@ Les mails passent bien dans l'autre sens :
 
 On vérifie du côté DNS en testant ce service via la commande `dig mail.l2-6.ephec-ti.be` :
 ![2024-05-10_01h18m09s_~ : bash — Konsole](https://github.com/MaximeMalpica/l2-6/assets/147056896/07850213-9995-45cf-a6a8-cb1900d7fd94)
+On observe qu'a ce niveau, le serveur renvoie bien mail.l2-6.ephec-ti.be. avec son adresse IP correspondante qui figure bien dans nos configurations.
 
-Le serveur renvoie bien mail.l2-6.ephec-ti.be. avec son IP.
-
-on regard wireshark, outlook ne trouve pas notre serveur :
-
+Au niveau de wireshark, outlook ne trouve pas notre serveur :
 ![FZEFZEFZE](https://github.com/MaximeMalpica/l2-6/assets/127987331/dd1a5c78-5a26-444f-b1ab-dea05f01ba00)
 
 
