@@ -128,7 +128,7 @@ Un point important a souligné est qu'il est donc nécessaire d'avoir une bonne 
 
 ***
 
-# CONCLUSION FINAL 
+# CONCLUSION FINALE
  
 Le TP09 sur High Throughput on Woodytoys nous a permis de tester et constater comment améliorer les performances de notre infrastructure Docker Swarm.
 En déployant les services Woodytoys sur notre Swarm via docker stack, nous avons réparti la charge sur plusieurs machines, assurant ainsi une redondance en cas de panne.
