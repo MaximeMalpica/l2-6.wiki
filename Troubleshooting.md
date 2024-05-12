@@ -7,8 +7,7 @@ Actuellement, le serveur de messagerie ne peut pas recevoir de nouveaux e-mails.
 Les mails passent bien dans l'autre sens :
 ![2024-05-10_00h50m04s_Mail - ABRAHAM Louis - Outlook — Mozilla Firefox](https://github.com/MaximeMalpica/l2-6/assets/147056896/a9c55a6b-aaa0-4cc3-ad5f-63ad38c06c28)
 
-On test note DNS avec dig :
-
+On vérifie du côté DNS en testant ce service via la commande `dig mail.l2-6.ephec-ti.be` :
 ![2024-05-10_01h18m09s_~ : bash — Konsole](https://github.com/MaximeMalpica/l2-6/assets/147056896/07850213-9995-45cf-a6a8-cb1900d7fd94)
 
 Le serveur renvoie bien mail.l2-6.ephec-ti.be. avec son IP.
