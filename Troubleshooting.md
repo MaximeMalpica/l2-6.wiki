@@ -2,7 +2,7 @@
 
 Actuellement, notre serveur de messagerie ne peut pas recevoir de nouveaux e-mails provenant d'autre service de messagerie.
 
-# Collecte de symptômes
+# Collecte de symptômes et outils utilisés
 
 Les mails passent bien dans l'autre sens :
 ![2024-05-10_00h50m04s_Mail - ABRAHAM Louis - Outlook — Mozilla Firefox](https://github.com/MaximeMalpica/l2-6/assets/147056896/a9c55a6b-aaa0-4cc3-ad5f-63ad38c06c28)
@@ -12,7 +12,7 @@ On vérifie du côté DNS en testant ce service via la commande `dig mail.l2-6.e
 
 On observe qu'a ce niveau, le serveur renvoie bien mail.l2-6.ephec-ti.be. avec son adresse IP correspondante qui figure bien dans nos configurations.
 
-Au niveau de wireshark, outlook ne trouve pas notre serveur :
+Au niveau de wireshark on observent que les communication Smtp ne semble pas avoir de problème, Nous avons procéder à l’enregistrement de la trace  , outlook ne trouve pas notre serveur :
 ![FZEFZEFZE](https://github.com/MaximeMalpica/l2-6/assets/127987331/dd1a5c78-5a26-444f-b1ab-dea05f01ba00)
 
 
