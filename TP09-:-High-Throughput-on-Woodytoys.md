@@ -5,7 +5,7 @@ Voici la page consacré au TP9 : High Throughput on Woodytoys. Elle contient les
 
 ## Docker stack
 ### Observations
-Cette partie consiste à mettre en commun les ressources (containers) via un docker stack. L'utilisation d'un docker stack nécessite un swarm que nous avons réalisés lors du TP08. 
+Cette partie consiste à mettre en commun les ressources (containers) via un docker compose, docker stack nous permet donc de faire cela.
 ![image](https://github.com/MaximeMalpica/l2-6/assets/147186523/a38bc20d-a237-44e7-8956-ddc92903988e)
 Concernant l'objectif du docker stack de ce TP09, il est demandé de deployer woodytoys sur Swarm, les services woodytoys demandé sont disponible [ici](https://github.com/xavier-dubruille/woodytoys).
 
