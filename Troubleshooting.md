@@ -41,6 +41,7 @@ Après un certain temps Outlook affiche que le mail n'a pas pu être envoyé :
 ![2024-05-10_00h50m24s_Mail - ABRAHAM Louis - Outlook — Mozilla Firefox](https://github.com/MaximeMalpica/l2-6/assets/147056896/e84db333-576b-4537-b34a-b21d03ecad02)
 
 Nous constatons en multipliant les méthodes pour recouper les informations et voire si elle sont cohérente entre elle qu'il semble que nos constations sur l'origine du problème étayer par les logs sont correct à ce stade .
+
 ![egrgergerger](https://github.com/MaximeMalpica/l2-6/assets/127987331/3aaac1f1-b7b6-4ccc-baf7-16cbc3c25417)
 
 
