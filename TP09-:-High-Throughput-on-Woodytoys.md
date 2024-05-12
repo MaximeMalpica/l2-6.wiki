@@ -30,7 +30,7 @@ En combinaison avec des logs qui vérifient ce qui se passe à l'intérieur des 
 
 ![a](https://github.com/MaximeMalpica/l2-6/assets/147056896/3554243f-bd85-4f05-8e39-19760dbc040c)
 
-Les services qui gèrent le site woodytoys sont effectivement répliqués ou prêts à être répliqués sur les trois VPS.
+Les services qui gèrent le site woodytoys sont effectivement répliqués ou prêts à être répliqués sur les trois VPS. Cependant pour assurer les performance de notre infrastructure "Woodytoys" il est nécessaire d'utilisés des mechanismes de surveillances automatique des container 'healthcare' en combinaison avec des logs sur nos container et  des contraintes de placements optimale de nos containers dans le cluster , sans oublier bien sure un suivit humains.
 
 ### Conclusions
 
@@ -50,7 +50,8 @@ On utilise Redis.
 Dans le fichier main.py on crée une fonction pour se connecter à la base de donnée
 ![b](https://github.com/MaximeMalpica/l2-6/assets/147056896/aa6df9f1-2624-4f60-9bcc-f40e8c8c4db8)
 
-Et on adapte les fonctions get_heavy() et get_last_product() pour qu'elles utilisent le cache
+Et on adapte les fonctions get_heavy() et get_last_product() pour qu'elles utilisent le cache avec une stratégie dite de cache aside qui permet a l'application de demander a la cache directement si elle a l'information que l'ont cherche sinon l'application a nouveaux va aller chercher cela dans la base de données et par la suite mettre cette information dans la cache qui a l'avantage d’être bien plus rapide qu'une base de données (des algorithme approprier vont choisir comment gérer l'espace memoir limiter de notre cache (ex FIFO , LRU, ...) ) ;
+
 ![c](https://github.com/MaximeMalpica/l2-6/assets/147056896/72d7abbc-554a-4d0f-8d08-98bd27428f20)
 ![d](https://github.com/MaximeMalpica/l2-6/assets/147056896/7713bb1e-bc34-4131-9b0f-cf917abb380a)
 
@@ -127,5 +128,12 @@ Un point important a souligné est qu'il est donc nécessaire d'avoir une bonne 
 
 ***
 
-# CONCLUSION
-Conclusion etc...
+# CONCLUSION FINAL 
+ 
+Le TP09 sur High Throughput on Woodytoys nous a permis de tester et constater comment améliorer les performances de notre infrastructure Docker Swarm.
+En déployant les services Woodytoys sur notre Swarm via docker stack, nous avons réparti la charge sur plusieurs machines, assurant ainsi une redondance en cas de panne.
+L'intégration d'une cache a accéléré le site en stockant les réponses de la base de données pour les requêtes récurrentes, cela améliore les performance de woodytoys .
+L'utilisation d'un CDN via gcore a optimisé la diffusion du contenu du site et réduit la charge sur notre infrastructure principale.
+Enfin, nous avons comprit que la mise en place d'une réplication de bases de données a amélioré les performances en réduisant la charge sur le serveur principal.
+
+Ces étapes ont permis d'optimiser notre infrastructure pour gérer un trafic important tout en garantissant des performances élevées . Une surveillance régulière de l'infrastructure est cependant essentielles pour maintenir les performances sur le long terme.
