@@ -30,7 +30,7 @@ Après un certain temps Outlook affiche que le mail n'a pas pu être envoyé :
 
 # Analyse des symptômes
 
-Le problème ne semble pas venir du DNS, et on a rien changé dans la configuration du serveur qui pourrait créer ce problème.
+Après avoir effectué des vérifications approfondies, il semble que le dysfonctionnement ne soit pas lié au DNS, et aucune modification n'a été apportée à la configuration du serveur qui pourrait être à l'origine de ce problème.
 
 En fait, le problème ne vient pas du serveur lui-même, mais du fait que l'adresse e-mail écrite en créant le compte n'était pas bonne :
 
@@ -40,7 +40,7 @@ louis2@mail.l2-6.ephec-ti.be ne marche pas puisque le serveur mail est le MX de 
 
 # Résolution du problème
 
-Créer un nouveau compte sur le serveur mail avec la bonne adresse
+Procédez à la création d'un nouveau compte utilisateur sur le serveur de messagerie en veillant à attribuer la bonne adresse électronique correspondant aux besoins spécifiques de l'utilisateur.
 
 # vérification
 
