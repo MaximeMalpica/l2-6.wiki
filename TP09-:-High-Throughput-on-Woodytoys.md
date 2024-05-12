@@ -76,7 +76,10 @@ Une fois la configuration terminée, il est important de vérifier que les fichi
 
 Des outils de mesure peuvent être utilisés pour évaluer l'impact de l'utilisation du CDN sur les performances du site web.
 
-Nous vérifions cela avec etc...
+Nous pouvons vérifier cela via les outils proposé de gcore, il permet de vérifier si le CDN est bien configurer.
+![image](https://github.com/MaximeMalpica/l2-6/assets/147186523/d5b97e6b-8a3a-4b6e-b421-75c4bb2465c8)
+![image](https://github.com/MaximeMalpica/l2-6/assets/147186523/4e98114b-ec49-4781-9f55-e07c6df41195)
+
 
 ### Conclusions
 La mise en place d'un CDN via 'gcore' améliore la vitesse de diffusion du contenu de notre site web en le distribuant via un réseau de serveurs. 
