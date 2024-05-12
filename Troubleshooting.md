@@ -12,7 +12,8 @@ On vérifie du côté DNS en testant ce service via la commande `dig mail.l2-6.e
 
 On observe qu'a ce niveau, le serveur renvoie bien mail.l2-6.ephec-ti.be. avec son adresse IP correspondante qui figure bien dans nos configurations.
 
-Au niveau de wireshark on observent que les communication Smtp ne semble pas avoir de problème, Nous avons procéder à l’enregistrement de la trace  , outlook ne trouve pas notre serveur :
+Au niveau de wireshark on observent que les communication Smtp ne semble pas avoir de problème nous n’excluons cependant toujours aucune possibilités à ce stade , Nous avons procéder à l’enregistrement de la trace sur le vps ou est héberger le serveur mail sur son interface réseau eth0 avec la commande : `sudo tcpdump -i eth0 -w nom_du_fichier_capture.pcap` 
+ 
 ![FZEFZEFZE](https://github.com/MaximeMalpica/l2-6/assets/127987331/dd1a5c78-5a26-444f-b1ab-dea05f01ba00)
 
 
@@ -39,7 +40,7 @@ Les causes potentielle que nous avons notées ;
 Après un certain temps Outlook affiche que le mail n'a pas pu être envoyé :
 ![2024-05-10_00h50m24s_Mail - ABRAHAM Louis - Outlook — Mozilla Firefox](https://github.com/MaximeMalpica/l2-6/assets/147056896/e84db333-576b-4537-b34a-b21d03ecad02)
 
-Nous constatons en multipliant les méthodes pour recouper les informations et voire si elle sont cohérente entre elle et il semble que nos constations sur les logs et notre raisonnement sont correct à ce stade.
+Nous constatons en multipliant les méthodes pour recouper les informations et voire si elle sont cohérente entre elle qu'il semble que nos constations sur étayer par les logs sont correct à ce stade.
 ![egrgergerger](https://github.com/MaximeMalpica/l2-6/assets/127987331/3aaac1f1-b7b6-4ccc-baf7-16cbc3c25417)
 
 
