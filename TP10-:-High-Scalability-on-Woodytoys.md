@@ -13,7 +13,7 @@ etcccc
 ### conclusions
 etcccc
 
-## PARTIE 2
+## Communication asynchrone
 ### observations
 etccc
 
@@ -21,9 +21,11 @@ etccc
 etccc
 
 ### conclusions
-etcc
+L'architecture avec communication asynchrone permet d'améliorer les performances du site web, car une services n'a plus besoin d'attendre la réponse d'un autre avant de passer à une autre tâche, et donc on ne perd pas de temps "à ne rien faire". Une surcharge sur un service ne bloque plus non plus totalement les autres services.
 
-## PARTIE 3
+Troisièmement on peut gérer plus finement la scalabilité, en répliquant seulement les microservices qui en ont besoin.
+
+## API
 ### observations
 etcc
 
