@@ -136,4 +136,4 @@ L'intégration d'une cache a accéléré le site en stockant les réponses de la
 L'utilisation d'un CDN via gcore a optimisé la diffusion du contenu du site et réduit la charge sur notre infrastructure principale.
 Enfin, nous avons comprit que la mise en place d'une réplication de bases de données a amélioré les performances en réduisant la charge sur le serveur principal.
 
-Ces étapes ont permis d'optimiser notre infrastructure pour gérer un trafic important tout en garantissant des performances élevées . Une surveillance régulière de l'infrastructure est cependant essentielles pour maintenir les performances sur le long terme.
+Ces étapes nous ont permis d'optimiser notre infrastructure pour gérer un trafic important avec des performances correcte . Une surveillance régulière de notre infrastructure est cependant essentielles pour maintenir les performances sur le long terme.
