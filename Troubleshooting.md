@@ -19,7 +19,7 @@ Au niveau de wireshark, outlook ne trouve pas notre serveur :
 On regarde les logs du container du serveur mail :
 ![2024-04-15_14h17m39s_(he202259) 54 37 13 241:49152 — Konsole](https://github.com/MaximeMalpica/l2-6/assets/147056896/b48a69f8-454f-451e-9746-6d5bffcd3116)
 
-On voit qu'un serveur d'Outlook se connecte, mais il se produit une erreur : "Recipient address rejected: User unknown in local recipient table"
+On peut observer qu'un serveur d'Outlook essayer de se connecter, mais il se produit une erreur : "Recipient address rejected: User unknown in local recipient table"
 ![2024-04-15_14h17m39s_(he202259) 54 37 13 241:49152 — Konsole2](https://github.com/MaximeMalpica/l2-6/assets/147056896/c0adc6ce-cebf-4f6f-bd70-9c21d9371986)
 
 Après un certain temps Outlook affiche que le mail n'a pas pu être envoyé :
