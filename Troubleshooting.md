@@ -1,6 +1,6 @@
 # Identification du problème
 
-On ne peux pas recevoir de mail sur le serveur
+Actuellement, le serveur de messagerie ne peut pas recevoir de nouveaux e-mails. Cette limitation compromet la réception et la gestion des messages entrants, impactant ainsi la communication et la productivité des utilisateurs dépendant du service de messagerie.
 
 # Collecte de symptômes
 
