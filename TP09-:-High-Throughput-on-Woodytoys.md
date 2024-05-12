@@ -14,6 +14,18 @@ Cette étape est donc nécessaire pour déployé correctement les ressources fou
 
 Après la modification de ces fichiers, le lancement des services via notre docker swarm ce fait en ligne commande.
 
+Concernant les performances de notre infrastructure, nous pourrions utiliser la commande time wget -r <votre_url> pour mesurer le temps nécessaire pour récupérer les ressources de l'URL demandée. Cela nous permettrait d'avoir une idée de la réactivité de notre système. En combinant cette commande de mesure de temps avec des outils ou des techniques qui simulent un trafic important, nous pourrions observer la réaction de notre infrastructure.
+
+Nous pourrions également envisager d'augmenter le nombre de réplicas ou de changer/modifier l'image pour un service à l'aide des commandes vues dans le TP08, notamment docker service update et docker service scale. Toutefois, il est important de noter qu'ajouter trop de réplicas pourrait certainement alourdir la charge du cluster sans nécessairement résoudre les problèmes de performance.
+
+Une approche pour tester artificiellement les performances consisterait à inclure des ralentissements artificiels dans l'application afin de simuler une surcharge. Cependant, cette approche ne fournirait pas une représentation exhaustive de l'ensemble des problèmes possibles et de leurs caractéristiques réelles.
+
+Une approche plus réaliste consisterait à ajouter des healthchecks, un mécanisme directement intégré à Docker Swarm, qui permettent de surveiller la réactivité et la santé des conteneurs. Les healthchecks peuvent être configurés pour être exécutés régulièrement, ce qui permet à Docker Swarm de réagir en cas de détection de problèmes sur l'un des conteneurs.
+
+En combinaison avec des logs qui vérifient ce qui se passe à l'intérieur des conteneurs, nous pourrions mettre en place des stratégies complètes et performantes. Les stratégies de cache utilisées et l'emplacement de nos conteneurs dans le cluster joueront également un rôle important. En effet, si l'infrastructure est mal configurée, tous les plans de redémarrage de conteneurs ou autres mesures correctives pourraient ne pas être efficaces, voire inutiles. 
+
+
+ 
 ### Analyses
 
 ![a](https://github.com/MaximeMalpica/l2-6/assets/147056896/3554243f-bd85-4f05-8e39-19760dbc040c)
