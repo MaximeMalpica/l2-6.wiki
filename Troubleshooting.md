@@ -1,6 +1,6 @@
 # Identification du problème
 
-Actuellement, le serveur de messagerie ne peut pas recevoir de nouveaux e-mails provenant d'autre service mail.
+Actuellement, notre serveur de messagerie ne peut pas recevoir de nouveaux e-mails provenant d'autre service de messagerie.
 
 # Collecte de symptômes
 
