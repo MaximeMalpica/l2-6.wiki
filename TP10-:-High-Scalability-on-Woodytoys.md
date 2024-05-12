@@ -1,4 +1,4 @@
-# INTRO 
+# INTRODUCTION
 Voici etc...
 
 ***
