@@ -19,7 +19,21 @@ Au niveau de wireshark, outlook ne trouve pas notre serveur :
 On regarde les logs du container du serveur mail :
 ![2024-04-15_14h17m39s_(he202259) 54 37 13 241:49152 — Konsole](https://github.com/MaximeMalpica/l2-6/assets/147056896/b48a69f8-454f-451e-9746-6d5bffcd3116)
 
-On peut observer qu'un serveur d'Outlook essayer de se connecter, mais il se produit une erreur : "Recipient address rejected: User unknown in local recipient table"
+On peut observer qu'un serveur d'Outlook essayer de se connecter, mais il se produit une erreur : "Recipient address rejected: User unknown in local recipient table"; L'erreur indique que le serveur mail (dans ce cas, le serveur Outlook) a tenté d'envoyer un mail à une adresse e-mail spécifique, mais que cette adresse e-mail n'est pas reconnue comme étant valide sur le serveur de messagerie de destination.
+
+-"Recipient address rejected" signifie que l'adresse du destinataire a été rejetée.
+-"User unknown" indique que l'utilisateur (ou la boîte aux lettres) associé à l'adresse e-mail n'est pas trouvé sur le serveur.
+-"in local recipient table" signifie que le serveur de messagerie a vérifié sa propre base de données locale des utilisateurs (ou destinataires) et n'a pas trouvé l'adresse e-mail dans cette table.
+
+Les causes potentielle que nous avons notées ;
+
+1. Erreur de saisie de l'adresse e-mail : Il est possible que l'adresse e-mail du destinataire ait été mal saisie ou qu'elle contienne des erreurs typographiques.
+
+2. Adresse e-mail non existante : L'adresse e-mail du destinataire pourrait ne pas exister du tout, ou elle pourrait avoir été supprimée du serveur de messagerie.
+
+3. Problèmes de configuration du serveur de messagerie : Il pourrait y avoir des problèmes de configuration sur le serveur de messagerie qui empêchent la reconnaissance des adresses e-mail valides.
+
+
 ![2024-04-15_14h17m39s_(he202259) 54 37 13 241:49152 — Konsole2](https://github.com/MaximeMalpica/l2-6/assets/147056896/c0adc6ce-cebf-4f6f-bd70-9c21d9371986)
 
 Après un certain temps Outlook affiche que le mail n'a pas pu être envoyé :
