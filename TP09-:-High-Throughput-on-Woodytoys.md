@@ -61,6 +61,8 @@ Ensuite on ajoute un servis Redis au docker-compose.yml, et on le relance.
 
 ![yeryereryery](https://github.com/MaximeMalpica/l2-6/assets/127987331/afce6d0f-afae-4f51-b149-dc61ac4fc019)
 
+on vois ici que l'on passe de 15 sec a des réponses au alentour des 70 ms.
+
 ![e](https://github.com/MaximeMalpica/l2-6/assets/147056896/d47a540f-0772-4749-8db6-e24af06ed316)
 
 
