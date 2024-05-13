@@ -110,7 +110,7 @@ Docker Configs : Docker configs est un mécanisme qui permet de gérer les fichi
 
 Docker Secrets : Docker secrets est un mécanisme similaire à Docker configs, mais il est spécifiquement conçu pour gérer des données sensibles telles que des clés d'API ou plus concrètement dans notre cas les certificats SSL, des mots de passe, etc. Les Docker secrets sont également stockés de manière sécurisée sur le nœud manager de Docker Swarm et sont distribués de manière sécurisée aux nœuds worker lors du déploiement d'un service. Contrairement aux Docker configs, les Docker secrets sont automatiquement supprimés de la mémoire vive du nœud worker après que le conteneur a été arrêté, ce qui renforce la sécurité des données sensibles.
 
-Ce sont donc deux mechanismes indispensable pour la mise en place de notre infrastructure existante "woodytoys" sur notre swarm ; Nous avons rencontrer de nombreux problème pour réaliser cela et n'avons pas réussit pour le moment à mettre en place notre infrastructure existante woodytoys sur notre swarm.
+Ce sont donc deux mechanismes indispensable pour la mise en place de notre infrastructure existante "woodytoys" sur notre swarm .
 
 ***
 
