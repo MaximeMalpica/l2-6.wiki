@@ -81,8 +81,8 @@ Cela contribue à réduire la charge sur chaque nœud individuel, le service res
  
 C'est donc une solution spécifique a notre cas ; des méthodes alternatives existent telle que:
 
--Configuration des nœuds managers pour qu'aucune tâche ne leur soit attribuée à l'exception de son rôle de manager.
--Stratégies de basculement (Failover) pour par exemple automatiquement redéployés les services sur des nœuds sains et sous-utilisés.
+-Configuration des nœuds managers pour qu'aucune tâche ne leur soit attribuée à l'exception de son rôle de manager. 
+-Stratégies de basculement (Failover) pour par exemple automatiquement redéployés les services sur des nœuds sains et sous-utilisés. 
 -Des solutions plus avancées, avec des mécanismes de santé intégrés, peuvent être nécessaires pour des cas plus complexes.
 
 
