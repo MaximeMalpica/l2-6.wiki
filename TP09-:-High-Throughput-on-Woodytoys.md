@@ -48,7 +48,8 @@ Le but de cette étape est d'accélérer le site woodytoys avec la mise en place
 On utilise Redis car c'est une base de données rapide adapter pour de la cache.
 
 Dans le fichier main.py on crée une fonction pour se connecter à la base de donnée
-![b](https://github.com/MaximeMalpica/l2-6/assets/147056896/aa6df9f1-2624-4f60-9bcc-f40e8c8c4db8)
+
+![egezrgezrgezrgzer](https://github.com/MaximeMalpica/l2-6/assets/127987331/564312a1-57f1-4a77-8416-8318079185fe)
 
 Et on adapte les fonctions get_heavy() et get_last_product() pour qu'elles utilisent le cache avec une stratégie dite de cache aside qui permet a l'application de demander a la cache directement si elle a l'information que l'ont cherche sinon l'application a nouveaux va aller chercher cela dans la base de données et par la suite mettre cette information dans la cache qui a l'avantage d’être bien plus rapide qu'une base de données (des algorithme approprier vont choisir comment gérer l'espace memoir limiter de notre cache (ex FIFO , LRU, ...) ) ;
 
