@@ -53,6 +53,8 @@ Dans le fichier main.py on crée une fonction pour se connecter à la base de do
 
 Et on adapte les fonctions get_heavy() et get_last_product() pour qu'elles utilisent le cache avec une stratégie dite de cache aside qui permet a l'application de demander a la cache directement si elle a l'information que l'ont cherche sinon l'application a nouveaux va aller chercher cela dans la base de données et par la suite mettre cette information dans la cache qui a l'avantage d’être bien plus rapide qu'une base de données (des algorithme approprier vont choisir comment gérer l'espace memoir limiter de notre cache (ex FIFO , LRU, ...) ) ;
 
+![fezfzefzefze](https://github.com/MaximeMalpica/l2-6/assets/127987331/758a25df-bec7-4cd6-8445-2d4899820d1f)
+
 ![c](https://github.com/MaximeMalpica/l2-6/assets/147056896/72d7abbc-554a-4d0f-8d08-98bd27428f20)
 ![d](https://github.com/MaximeMalpica/l2-6/assets/147056896/7713bb1e-bc34-4131-9b0f-cf917abb380a)
 
