@@ -91,7 +91,7 @@ C'est donc une solution spécifique a notre cas ; des méthodes alternatives exi
 Nous avons donc ajouter les lignes suivantes à notre fichier de zone DNS pour réaliser "le DNS Round Robin" ;
 ![zdfzefzefzefgzergzergze](https://github.com/MaximeMalpica/l2-6/assets/127987331/1062ea72-3b05-4abe-8ebd-f5361cdafb90)
 
-Trois adresses IPv4 différentes (54.37.12.85, 54.37.14.3 et 54.37.13.241) sont associées au nom de domaine swarml2-6; Lorsqu'un client effectue une requête DNS pour résoudre ce nom de domaine en une adresse IP, le serveur DNS renvoie une des adresses IP dans une rotation, alternant entre les différentes adresses IPv4 à chaque requête. Cela permet de répartir la charge entre les différentes adresses IPv4 et les nœuds correspondants de manière équilibrée; le TTL choisie choisie de 150 secondes est arbitraire et devrait être adapter selon les cas.
+Trois adresses IPv4 différentes (54.37.12.85, 54.37.14.3 et 54.37.13.241) sont associées au nom de domaine swarml2-6; Lorsqu'un client effectue une requête DNS pour résoudre ce nom de domaine en une adresse IP, le serveur DNS renvoie une des adresses IP dans une rotation, alternant entre les différentes adresses IPv4 à chaque requête. Cela permet de répartir la charge entre les différentes adresses IPv4 et les nœuds correspondants de manière équilibrée; le TTL choisie de 150 secondes est arbitraire et devrait être adapter selon les cas.
 
 Après nous être assurer que les enregistrements se sont correctement propagés à travers notre infrastructure DNS. Le DNS Round Robin sera opérationnel et permettra une distribution équilibrée des charges entre les différentes adresses IP de nos 3 vps qui sont tous trois managers dans le swarm ou sont nos services.
 
