@@ -8,10 +8,11 @@ Ce TP10 est axé sur la scalabilité, nous allons changer dans un premier temps 
 
 
 ### analyses
-etcccc
+![image2134543536](https://github.com/MaximeMalpica/l2-6/assets/147056896/0b7cc4aa-ca09-4ccd-b708-f353a4a96d41)
+
 
 ### conclusions
-etcccc
+Grâce aux microservices peut gérer plus finement la scalabilité, en répliquant seulement les microservices qui en ont besoin.
 
 ## Communication asynchrone
 ### observations
@@ -22,8 +23,6 @@ etccc
 
 ### conclusions
 L'architecture avec communication asynchrone permet d'améliorer les performances du site web, car une services n'a plus besoin d'attendre la réponse d'un autre avant de passer à une autre tâche, et donc on ne perd pas de temps "à ne rien faire". Une surcharge sur un service ne bloque plus non plus totalement les autres services.
-
-Troisièmement on peut gérer plus finement la scalabilité, en répliquant seulement les microservices qui en ont besoin.
 
 ## API
 ### observations
