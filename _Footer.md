@@ -1,6 +1,6 @@
 # WIKI DES TRAVAUX PRATIQUES DU COURS D'ADMIN 2
 
-Bienvenue sur le dépôt GitHub de notre projet, basé sur les travaux pratiques 3, 4, 5 et 6 du cours d'administration système 2. 
+Bienvenue sur le dépôt GitHub de notre projet, basé sur les travaux pratiques 3, 4, 5, 6, 7, 8, 9 et 10 du cours d'administration système 2. 
 Notre projet vise à mettre en pratique les concepts et les compétences acquises au cours de ces TP. 
 
 Voici un listing des différents travaux pratiques effectué :
