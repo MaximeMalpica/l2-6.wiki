@@ -76,7 +76,7 @@ En apprenant à utiliser les commandes docker swarm, docker node, et docker serv
 ## DNS Round robin 
 ### Observations
 
-Il nous est demander de mettre en place un DNS Round Robin pour gérer la résilience de notre environnement Docker Swarm cela permettra de répartir les charges entre plusieurs nœuds et d'éviter les points de défaillance uniques. Concrètement nous aurons plusieurs adresses IP associées à un seul nom de domaine, ce qui permet aux clients d'accéder à notre service en utilisant n'importe laquelle de ces adresses IP.
+Il nous est demander de mettre en place un DNS Round Robin pour gérer la résilience de notre environnement Docker Swarm cela permettra de répartir les charges entre plusieurs nœuds et d'éviter les points de défaillance uniques. Concrètement nous aurons plusieurs adresses IP associées à un seul nom de domaine, ce qui permet aux clients d'accéder à notre service en utilisant n'importe laquelle de ces adresses IP (le dns sert ainsi de load balancer).
 Cela contribue à réduire la charge sur chaque nœud individuel, le service reste accessible même si l'une des adresses IP devient inaccessible cependant les clients peuvent toujours accéder à des nœuds indisponibles si une adresse IP est toujours renvoyée par le serveur DNS, même si le nœud associé est hors service. De plus, le DNS Round Robin ne prend pas en compte l'état de santé réel des nœuds du cluster, ce qui peut entraîner des performances inégales si certains nœuds sont surchargés ou indisponibles.
  
 C'est donc une solution spécifique a notre cas ; des méthodes alternatives existent telle que:
