@@ -8,6 +8,9 @@ Voici un listing des différents travaux pratiques effectué :
 * TP4 : DNS public
 * TP5 : Configuration du service web public
 * TP6 : Sécurisation du service web public
+* TP7 : Sécurisation du service mail 
+* TP8 : Docker Swarm & High availability 
+* TP9 : High Throughput on Woodytoys 
 
 Voici un lien vers les différents fichiers qui sont la base de c'est tp.
 * [DNS](https://github.com/MaximeMalpica/l2-6/wiki/DNS)
