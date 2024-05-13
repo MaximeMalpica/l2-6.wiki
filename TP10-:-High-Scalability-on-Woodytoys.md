@@ -12,6 +12,10 @@ Ce TP10 est axé sur la scalabilité, nous allons changer dans un premier temps 
 Nous avons séparer le service woody_api en trois micros-services : misc, order et products.
 ![af](https://github.com/MaximeMalpica/l2-6/assets/147056896/f7dc72ff-3fab-4356-a967-0b44db6598b9)
 
+Voici notre fichier nginx
+![ar](https://github.com/MaximeMalpica/l2-6/assets/147056896/08a1cabf-c7a5-4a2a-857b-dae66996fba9)
+
+
 ### conclusions
 Grâce aux microservices peut gérer plus finement la scalabilité, en répliquant seulement les microservices qui en ont besoin.
 
