@@ -32,7 +32,7 @@ etcc
 etcc
 
 ### conclusions
-etccc
+L'API nous protèges des flux trop importants de requête générés en masse en limitant le nombre de requêtes depuis une machine dans un temps donné.
 
 ***
 
