@@ -30,7 +30,7 @@ En combinaison avec des logs qui vérifient ce qui se passe à l'intérieur des 
 
 ![ac](https://github.com/MaximeMalpica/l2-6/assets/147056896/b2cda36d-5bca-4307-96c1-3a96b7635a46)
 
-Les services qui gèrent le site woodytoys sont effectivement répliqués. Cependant pour assurer les performance de notre infrastructure "Woodytoys" il est nécessaire d'utilisés des mechanismes de surveillances automatique des container 'healthcare' en combinaison avec des logs sur nos container et  des contraintes de placements optimale de nos containers dans le cluster , sans oublier bien sure un suivit humains.
+Les services qui gèrent le site woodytoys peuvent effectivement être répliqués. Cependant pour assurer les performance de notre infrastructure "Woodytoys" il est nécessaire d'utilisés des mechanismes de surveillances automatique des container 'healthcare' en combinaison avec des logs sur nos container et  des contraintes de placements optimale de nos containers dans le cluster , sans oublier bien sure un suivit humains.
 
 ### Conclusions
 
