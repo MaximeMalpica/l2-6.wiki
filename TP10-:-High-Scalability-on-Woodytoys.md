@@ -1,5 +1,6 @@
 # INTRODUCTION
 Ce TP10 est axé sur la scalabilité, nous allons changer dans un premier temps les services via des micro-services. Ensuite nous allons mettre en place une communication asynchrone. Et pour finir nous allons configurer une API Gateway.
+![image2134543536](https://github.com/MaximeMalpica/l2-6/assets/147056896/0b7cc4aa-ca09-4ccd-b708-f353a4a96d41)
 
 ***
 
@@ -8,8 +9,8 @@ Ce TP10 est axé sur la scalabilité, nous allons changer dans un premier temps 
 
 
 ### analyses
-![image2134543536](https://github.com/MaximeMalpica/l2-6/assets/147056896/0b7cc4aa-ca09-4ccd-b708-f353a4a96d41)
-
+Nous avons séparer le service woody_api en trois micros-services : misc, order et products.
+![af](https://github.com/MaximeMalpica/l2-6/assets/147056896/f7dc72ff-3fab-4356-a967-0b44db6598b9)
 
 ### conclusions
 Grâce aux microservices peut gérer plus finement la scalabilité, en répliquant seulement les microservices qui en ont besoin.
