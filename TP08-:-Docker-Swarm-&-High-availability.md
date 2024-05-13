@@ -48,18 +48,18 @@ Les services Docker Swarm permettent de regrouper un ou plusieurs conteneurs ide
 
 2. Nous copions la commande fournit `docker swarm join --token xxx` sur les 2 autres vps qui rejoindrons comme worker.
 
-3. Le manager principal peut vérifie avec la commande `docker node ls` la precense de des autre noeuds du cluster , afin de les promouvoir en manager (si il le veut, il peut également demote un manager en worker) pour former notre quorum avec la commande `docker promote HOSTNAME`.
+3. Le manager principal peut vérifie avec la commande `docker node ls` la precense des autre noeuds du cluster , afin de les promouvoir en manager (si il le veut, il peut également demote un manager en worker) pour former notre quorum avec la commande `docker promote HOSTNAME`.
 
 ![adminnnnnnnnnnnnnnnnnnnnnnnnnnn](https://github.com/MaximeMalpica/l2-6/assets/127987331/a1978d80-b4c8-466f-b739-ff0d171e8cdd)
 
-En réalisant c'est étapes nous aurons mise en place un environnement de clustering pour nos applications Docker, effectuer la gestion des noeuds en créant un quorum constituer de 3 manager pour assurer la haute disponibilité des services du cluster.
+En réalisant c'est étapes nous aurons mise en place un environnement de clustering pour nos applications Docker, effectuer la gestion des noeuds en créant un quorum constituer de 3 managers pour assurer la haute disponibilité des services du cluster.
 
-Pour démarrer un service Docker qui va être exécuté dans notre cluster Swarm, nous pouvons utiliser la commande `docker service create --name web -p 8080:80 --replicas 2 votre_user/votre_image:version`; cette commande va spécifier à docker que l'ont souhait créer un nouveaux service , L'option --replicas spécifie combien de copies du service doivent être exécutées simultanément. Pour assurer la haute disponibilité et la scalabilité des services dans un cluster Swarm. Avec deux répliques dans cet exemple, chaque réplique du service sera déployée sur un nœud distinct du cluster; Si l'une des répliques échoue, Docker Swarm peut redéployer automatiquement une nouvelle réplique pour maintenir le nombre spécifié de répliques (2 dans notre cas) en cours d'exécution.
+Pour démarrer un service Docker qui va être exécuté dans notre cluster Swarm, nous pouvons utiliser la commande `docker service create --name web -p 8080:80 --replicas 2 votre_user/votre_image:version`; cette commande va spécifier à docker que l'ont souhait créer un nouveaux service , L'option --replicas spécifie combien de copies du service doivent être exécutées simultanément. Pour assurer la haute disponibilité et la scalabilité des services dans un cluster Swarm. Avec deux répliques (replicas) dans cet exemple, chaque réplique du service sera déployée sur un nœud distinct du cluster; Si l'une des répliques échoue, Docker Swarm peut redéployer automatiquement une nouvelle réplique pour maintenir le nombre spécifié de répliques (2 dans notre cas) en cours d'exécution.
 une fois démarrer il est possible d'inspecter nos service en cours avec divers commandes `docker service` ;
 
 ![zeazeaz](https://github.com/MaximeMalpica/l2-6/assets/127987331/14235bfe-4412-418d-8df7-02b86509a866)
 
-Pour assurer la haute disponibilité `docker service update` et `docker service scale` nous permettent entre autre de mettre a jour l'image utiliser pour ou service ou de change sont nombres de replica sans devoir supprimer le service avec `docker service rm votre_service` se qui aurait un impacte négative sur la disponibilités de nos services.
+Pour assurer la haute disponibilité `docker service update` et `docker service scale` nous permettent entre autre de mettre a jour l'image utiliser pour nos services ou de change sont nombres de replica sans devoir supprimer le service avec `docker service rm votre_service` se qui aurait un impacte négative sur la disponibilités de nos services.
 Docker propose également des options plus sophistiqué et directement intégrer , les paramètres de rolling update , spécifiquement sur base de la commande 'docker service update' docker swarm peut mettre a jour nos services avec des consignes particulière pour limité l'impacte sur nos services , on peut spécifie dans les paramètres de rolling update le nombre de répliques mises à jour simultanément, le délai entre les mises à jour, etc. Cela permet d'éviter les temps d'arrêt prolongés et de garantir la haute disponibilités et marche particulièrement bien avec les healthchecks qui sont des mécanismes également intégrés dans Docker Swarm permettant d'analyser l'état de fonctionnement de nos conteneurs.
 
 Réaction à l'arrêt d'un nœud :
@@ -69,9 +69,9 @@ Dans le cas ou ont a seulement un replica d'un service et que le nœud sur leque
 
 ### Conclusions
 
-La mise en place d'un Swarm avec Docker offre une solution robuste pour la gestion des applications distribuées, en permettant la répartition efficace des charges de travail sur plusieurs nœuds.
-La gestion fine des nœuds et des services permet une adaptation flexible aux besoins spécifiques de l'infrastructure et des applications déployées.
-En apprenant à utiliser les commandes docker swarm, docker node, et docker service, nous acquérons une compréhension approfondie de la configuration et de la gestion d'un environnement Docker Swarm.
+La mise en place d'un Swarm avec Docker est une solution pour la gestion des applications et permet la répartition efficace des charges de travail sur plusieurs nœuds.
+La gestion précises des nœuds et des services permet une adaptation aux besoins spécifiques de l'infrastructure et des applications déployées.
+En apprenant à utiliser les commandes docker swarm, docker node, et docker service, nous acquérons une certaine compréhension de la configuration et de la gestion d'un environnement Docker Swarm.
 
 ## DNS Round robin 
 ### Observations
@@ -116,4 +116,4 @@ Ce sont donc deux mechanismes indispensable pour la mise en place de notre infra
 
 # CONCLUSION FINALE
 
-Le TP8 sur Docker Swarm & la haute disponibilité nous a donné un aperçu détaillé de la gestion des conteneurs dans un environnement docker qui est complet et propose de nombreuse options. Nous avons appris à publier des images sur DockerHub, à mettre en place un cluster Docker Swarm et à gérer des services de manière efficace. En explorant des concepts comme la redondance des nœuds, la résilience des services et la sécurisation des échanges, Bien que Docker Swarm soit une solution robuste et que de nombreux mechanisme pour la sécurité et l hautes disponibilités soit proposer dans l'environnent docker, d'autres alternatives comme Kubernetes existent pour repondre à des cas parfois plus complexe. En résumé, ce TP nous a montrer comment déployer et gérer des scénarios simplifier avec pour but Savoir initialiser un Docker Swarm , Exécuter et mettre à jour un service sur notre cluster  pour appliquer cela dans des cas concret telle que déployer woodytoy sur docker swarm.
+Le TP8 sur Docker Swarm & la haute disponibilité nous a donné un aperçu détaillé de la gestion des conteneurs dans un environnement docker qui est relativement complet. Nous avons appris à publier des images sur DockerHub, à mettre en place un cluster Docker Swarm et à gérer des services de manière efficace. En explorant des concepts comme la redondance des nœuds, la résilience des services et la sécurisation des échanges, Bien que Docker Swarm soit une solution convaincante et que de nombreux mechanisme pour la sécurité et la hautes disponibilités soit proposer dans l'environnent docker, d'autres alternatives comme Kubernetes existent pour repondre à des cas parfois plus complexe. En résumé, ce TP nous a montrer comment déployer et gérer des scénarios simplifier avec pour but de Savoir initialiser un Docker Swarm , Exécuter et mettre à jour un service sur notre cluster pour appliquer cela dans des cas concret telle que déployer woodytoy sur docker swarm.
