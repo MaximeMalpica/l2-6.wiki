@@ -13,6 +13,7 @@ Nous avons séparer le service woody_api en trois micros-services : misc, order 
 ![af](https://github.com/MaximeMalpica/l2-6/assets/147056896/f7dc72ff-3fab-4356-a967-0b44db6598b9)
 
 Voici notre fichier nginx
+
 ![ar](https://github.com/MaximeMalpica/l2-6/assets/147056896/08a1cabf-c7a5-4a2a-857b-dae66996fba9)
 
 
