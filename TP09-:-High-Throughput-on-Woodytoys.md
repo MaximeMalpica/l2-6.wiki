@@ -59,7 +59,10 @@ Si la donnée n'est pas dans le cache on utilise la base de donnée et on ajoute
 
 Ensuite on ajoute un servis Redis au docker-compose.yml, et on le relance.
 
+![yeryereryery](https://github.com/MaximeMalpica/l2-6/assets/127987331/afce6d0f-afae-4f51-b149-dc61ac4fc019)
+
 ![e](https://github.com/MaximeMalpica/l2-6/assets/147056896/d47a540f-0772-4749-8db6-e24af06ed316)
+
 
 ### Conclusions
 
