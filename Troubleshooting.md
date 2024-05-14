@@ -62,7 +62,7 @@ Il est également judicieux de supprimée l'ancien compte utilisateur .
 
 # vérification
 
-Cette fois-ci on peut recevoir des mails sur le serveur , les messages d'erreurs dans les log on naturellement disparue et les serveur mail telle que outlook et proton mail ne renvoi plus de message d'erreur ; les e-mail sont donc selon toutes vraisemblance correctement envoyer:
+Cette fois-ci on peut recevoir des mails sur le serveur , les messages d'erreurs dans les log on naturellement disparue et les services de messagerie  telle que outlook et proton mail ne renvoi plus de message d'erreur ; les e-mail sont donc selon toutes vraisemblance correctement envoyer:
 
 ![2024-05-10_00h52m20s_test1 - Mozilla Thunderbird](https://github.com/MaximeMalpica/l2-6/assets/147056896/13e3af59-47bc-4d56-8958-0e2be7c03bce)
 ![2024-05-10_00h51m47s_Mail - ABRAHAM Louis - Outlook — Mozilla Firefox](https://github.com/MaximeMalpica/l2-6/assets/147056896/e8f24b28-04f4-40ae-a18c-4f0b99c2aaa6)
