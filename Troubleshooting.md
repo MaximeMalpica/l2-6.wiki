@@ -12,7 +12,7 @@ On vérifie du côté DNS en testant ce service via la commande `dig mail.l2-6.e
 
 On observe qu'a ce niveau, le serveur renvoie bien mail.l2-6.ephec-ti.be. avec son adresse IP correspondante qui figure bien dans nos configurations.
 
-Au niveau de wireshark on observent que les communication Smtp ne semble pas avoir de problème nous n’excluons cependant toujours aucune possibilités à ce stade , Nous avons procéder à l’enregistrement de la trace sur le vps ou est héberger le serveur mail sur son interface réseau eth0 avec la commande : `sudo tcpdump -i eth0 -w nom_du_fichier_capture.pcap`,En effet outlook peut nous joindre mais dans les échanges SMTP certaines information sensible peuvent être masquer dans notre capture wireshark,  
+Au niveau de wireshark on observent que les communication Smtp ne semble pas avoir de problème nous n’excluons cependant toujours aucune possibilités à ce stade , Nous avons procéder à l’enregistrement de la trace sur le vps ou est héberger le serveur mail sur son interface réseau eth0 avec la commande : `sudo tcpdump -i eth0 -w nom_du_fichier_capture.pcap`,En effet outlook peut nous joindre mais dans les échanges SMTP certaines information sensible peuvent être masquer dans notre capture wireshark, ce que nous soupçonnons ici.
  
 ![FZEFZEFZE](https://github.com/MaximeMalpica/l2-6/assets/127987331/dd1a5c78-5a26-444f-b1ab-dea05f01ba00)
 
