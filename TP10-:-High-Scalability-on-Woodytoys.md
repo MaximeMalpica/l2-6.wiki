@@ -35,7 +35,9 @@ L'architecture avec communication asynchrone permet d'améliorer les performance
 etcc
 
 ### analyses
-etcc
+![aaa](https://github.com/MaximeMalpica/l2-6/assets/147056896/230d5b2c-41e8-44fa-bf1a-987dab7265e2)
+![aab](https://github.com/MaximeMalpica/l2-6/assets/147056896/7eca342c-bed7-4927-8dfb-9fa06f8c650c)
+
 
 ### conclusions
 L'API nous protèges des flux trop importants de requête générés en masse en limitant le nombre de requêtes depuis une machine dans un temps donné.
