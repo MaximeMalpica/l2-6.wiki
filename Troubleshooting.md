@@ -53,7 +53,7 @@ En fait, le problème ne vient pas du serveur lui-même, mais du fait que l'adre
 
 ![2024-05-10_00h50m24s_Mail - ABRAHAM Louis - Outlook — Mozilla Firefox2](https://github.com/MaximeMalpica/l2-6/assets/147056896/7291ace0-4a48-41da-90c0-c3ff4704aa24)
 
-En lisant attentivement les log on comprend que louis2@mail.l2-6.ephec-ti.be ne marche pas puisque le serveur mail est le MX de l2-6.ephec-ti.be, pas de mail.l2-6.ephec-ti.be. Il faut donc crée les adresses avec @l2-6.ephec-ti.be , les réponse d'erreurs relayer par protonmail et outlook nous l'indique également. 
+En lisant attentivement les log on comprend que louis2@mail.l2-6.ephec-ti.be ne marche pas puisque le serveur mail est le MX de l2-6.ephec-ti.be, pas de mail.l2-6.ephec-ti.be. Il faut donc crée les adresses avec @l2-6.ephec-ti.be , la réponse d'erreurs relayer par protonmail nous l'indique également. 
 
 # Résolution du problème
 
