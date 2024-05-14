@@ -22,11 +22,11 @@ On regarde les logs du container du serveur mail :
 
 On peut observer dans les logs propre a notre service mail qu'un serveur d'Outlook à essayer de se connecter, mais il se produit une erreur : "Recipient address rejected: User unknown in local recipient table"; L'erreur indique que le serveur mail (dans ce cas, le serveur Outlook) a tenté d'envoyer un mail à une adresse e-mail spécifique, mais que cette adresse e-mail n'est pas reconnue comme étant valide sur le serveur de messagerie de destination.
 
--"Recipient address rejected" signifie que l'adresse du destinataire a été rejetée.
--"User unknown" indique que l'utilisateur (ou la boîte aux lettres) associé à l'adresse e-mail n'est pas trouvé sur le serveur.
--"in local recipient table" signifie que le serveur de messagerie a vérifié sa propre base de données locale des utilisateurs (ou destinataires) et n'a pas trouvé l'adresse e-mail dans cette table.
+1. "Recipient address rejected" signifie que l'adresse du destinataire a été rejetée.
+2. "User unknown" indique que l'utilisateur associé à l'adresse e-mail n'est pas trouvé sur le serveur.
+3. "in local recipient table" signifie que le serveur de messagerie a vérifié sa propre base de données locale des utilisateurs (ou destinataires) et n'a pas trouvé l'adresse e-mail dans cette table.
 
-Les causes potentielle que nous avons notées ;
+Les causes potentielle que nous avons notées sont ;
 
 1. Erreur de saisie de l'adresse e-mail : Il est possible que l'adresse e-mail du destinataire ait été mal saisie ou qu'elle contienne des erreurs typographiques.
 
