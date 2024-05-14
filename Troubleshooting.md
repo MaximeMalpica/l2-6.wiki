@@ -17,7 +17,7 @@ Au niveau de wireshark on observent que les communication Smtp ne semble pas avo
 ![FZEFZEFZE](https://github.com/MaximeMalpica/l2-6/assets/127987331/dd1a5c78-5a26-444f-b1ab-dea05f01ba00)
 
 
-On regarde les logs du container du serveur mail :
+Nous regardons donc les logs du container du serveur mail :
 ![2024-04-15_14h17m39s_(he202259) 54 37 13 241:49152 — Konsole](https://github.com/MaximeMalpica/l2-6/assets/147056896/b48a69f8-454f-451e-9746-6d5bffcd3116)
 
 On peut observer dans les logs propre a notre service mail qu'un serveur d'Outlook à essayer de se connecter, mais il se produit une erreur : "Recipient address rejected: User unknown in local recipient table"; L'erreur indique que le serveur mail (dans ce cas, le serveur Outlook) a tenté d'envoyer un mail à une adresse e-mail spécifique, mais que cette adresse e-mail n'est pas reconnue comme étant valide sur le serveur de messagerie de destination.
